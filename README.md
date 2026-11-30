@@ -1,0 +1,136 @@
+<div align="center">
+
+<a href="https://github.com/yooeonwoo"><img src="assets/hero.svg" width="100%" alt="Eonwoo Yoo: fast kernels, verified proofs"></a>
+
+<!-- live:badges -->
+<a href="https://www.gpumode.com/leaderboard/541"><img alt="GPU MODE leaderboards" src="https://img.shields.io/badge/GPU%20MODE-%231%20prefixsum%20%C2%B7%20%232%20histogram%20%C2%B7%20%233%20grayscale-f59e0b?style=for-the-badge&labelColor=0b1020&logo=nvidia&logoColor=white"></a>
+<a href="https://github.com/google-deepmind/formal-conjectures/pulls?q=is%3Apr+author%3Ayooeonwoo+is%3Amerged"><img alt="formal-conjectures merged PRs" src="https://img.shields.io/badge/DeepMind%20formal--conjectures-10%20PRs%20merged-4f7cff?style=for-the-badge&labelColor=0b1020"></a>
+<a href="https://palomar-registry.org/"><img alt="Palomar registry" src="https://img.shields.io/badge/Palomar%20registry-70%20results%20%C2%B7%20%235%20all--time-8b5cf6?style=for-the-badge&labelColor=0b1020"></a>
+<a href="https://orcid.org/0009-0007-9145-8904"><img alt="ORCID" src="https://img.shields.io/badge/ORCID-0009--0007--9145--8904-a6ce39?style=for-the-badge&labelColor=0b1020&logo=orcid&logoColor=white"></a>
+<!-- /live:badges -->
+<a href="https://www.upwork.com/freelancers/~01b3d85ce9a9d63d0c"><img alt="Hire me on Upwork" src="https://img.shields.io/badge/Hire%20me-Upwork-14a800?style=for-the-badge&logo=upwork&logoColor=white&labelColor=0b1020"></a>
+
+<br>
+
+**I hand-tune CUDA/PTX for NVIDIA Hopper & Blackwell, formalize published mathematics in Lean 4,<br>and build AI systems for real businesses. Same obsession every time: make it fast, then make it certain.**
+
+</div>
+
+<br>
+
+## ⚡ GPU kernels: GPU MODE leaderboards
+
+<a href="https://github.com/yooeonwoo/gpu-mode-h100-b200-kernels"><img src="assets/podium.svg" width="100%" alt="GPU MODE standings for prefixsum_v2 (H100), histogram_v2 (H100) and grayscale_v2 (B200)"></a>
+
+<!-- live:gpumode -->
+| Leaderboard | GPU | Rank | Time | Margin | Submission |
+|---|---|---|---|---|---|
+| [`prefixsum_v2`](https://www.gpumode.com/leaderboard/541) | NVIDIA H100 | 🥇 **#1** of 31 | **717.291 µs** | +0.395 µs over #2 | `#979165` |
+| [`histogram_v2`](https://www.gpumode.com/leaderboard/539) | NVIDIA H100 | 🥈 **#2** of 32 | **11.077 µs** | +0.210 µs over #3 | `#979123` |
+| [`grayscale_v2`](https://www.gpumode.com/leaderboard/538) | NVIDIA B200 | 🥉 **#3** of 53 | **589.845 µs** | +0.487 µs over #4 | `#979179` |
+<!-- /live:gpumode -->
+
+<details>
+<summary><b>What's inside the kernels</b></summary>
+<br>
+
+- **`prefixsum_v2` · H100**: single-pass decoupled look-back where each tile publishes one relaxed 64-bit GPU-scope word (no `MEMBAR` / `CCTL.IVALL` in the SASS), 4-lane look-back probing, warp-specialized 2¹⁵-float tiles and a persisting-L2 window.
+- **`histogram_v2` · H100**: exact 128×1024 tiling at 29 registers, `bfe.u32` → `PRMT` byte extraction feeding shared-memory `ATOMS.POPC.INC`, rotated bin ownership for a conflict-free epilogue.
+- **`grayscale_v2` · B200**: a three-zone L2 write-retention policy sized for Blackwell's L2, 256-bit vector loads/stores and an XOR swizzle, at about 7.28 TB/s effective bandwidth.
+
+Code, 28 correctness tests and write-ups in English and Korean: **[yooeonwoo/gpu-mode-h100-b200-kernels](https://github.com/yooeonwoo/gpu-mode-h100-b200-kernels)**
+
+</details>
+
+## 🧮 Formal mathematics: Lean 4 + Mathlib
+
+<img src="assets/numbers.svg" width="100%" alt="By the numbers: merged PRs, Palomar results, Lean 4 repositories, DOIs and yearly contributions">
+
+Machine-checked Lean 4 formalizations of **published** theorems and counterexamples. Each one builds at a pinned commit and is registered on [Palomar](https://palomar-registry.org/), and several are linked from Google DeepMind's [formal-conjectures](https://github.com/google-deepmind/formal-conjectures). A few favourites:
+
+| Result | Original work | Lean 4 | Registry | |
+|---|---|---|---|---|
+| Inscribed squares in C² Jordan curves | Stromquist 1989 | [inscribed-square-c2-lean](https://github.com/yooeonwoo/inscribed-square-c2-lean) | [2026-11-28-000038](https://palomar-registry.org/entry?id=PALOMAR-2026-11-28-000038&version=1) | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24625491.svg)](https://doi.org/10.5281/zenodo.24625491) |
+| Sharp finite-field Kakeya bound | Bukh–Chao 2021 | [kakeya-finite-lean](https://github.com/yooeonwoo/kakeya-finite-lean) | [2026-11-29-000035](https://palomar-registry.org/entry?id=PALOMAR-2026-11-29-000035&version=1) | ✅ [DeepMind #8657](https://github.com/google-deepmind/formal-conjectures/pull/8657) |
+| Talagrand's convexity conjecture (Green's Problem 54) | Hua–Song–Tudose 2026 | [green-open-problem-54-lean](https://github.com/yooeonwoo/green-open-problem-54-lean) | [2026-11-28-000082](https://palomar-registry.org/entry?id=PALOMAR-2026-11-28-000082&version=1) | ✅ [DeepMind #8613](https://github.com/google-deepmind/formal-conjectures/pull/8613) |
+| Six standard deviations suffice | Spencer 1985 | [spencer-six-standard-deviations-lean](https://github.com/yooeonwoo/spencer-six-standard-deviations-lean) | [2026-11-29-000042](https://palomar-registry.org/entry?id=PALOMAR-2026-11-29-000042&version=1) | ✅ [DeepMind #8659](https://github.com/google-deepmind/formal-conjectures/pull/8659) |
+| Hedetniemi's conjecture is false | Shitov 2019 | [hedetniemi-shitov-lean](https://github.com/yooeonwoo/hedetniemi-shitov-lean) | [2026-11-29-000046](https://palomar-registry.org/entry?id=PALOMAR-2026-11-29-000046&version=1) | |
+| Kaplansky's unit conjecture fails in every characteristic | Murray 2021 · Gardam 2024 | [kaplansky-unit-conjecture-disproof-lean](https://github.com/yooeonwoo/kaplansky-unit-conjecture-disproof-lean) | [2026-11-29-000045](https://palomar-registry.org/entry?id=PALOMAR-2026-11-29-000045&version=1) | |
+| R(3,k) = Θ(k²/log k), a short proof | Harris–Hefty–Horn–King–Pfender 2026 | [ramsey-r3k-short-lean](https://github.com/yooeonwoo/ramsey-r3k-short-lean) | [2026-11-29-000092](https://palomar-registry.org/entry?id=PALOMAR-2026-11-29-000092&version=1) | |
+| Claude's Cycles: Hamiltonian decompositions of the 3-D directed torus | Knuth | [claudes-cycles-even-lean](https://github.com/yooeonwoo/claudes-cycles-even-lean) | [2026-11-29-000139](https://palomar-registry.org/entry?id=PALOMAR-2026-11-29-000139&version=1) | |
+
+📚 **[The full catalog: all <!-- live:palomar-count -->70<!-- /live:palomar-count --> registered results →](CATALOG.md)**
+
+## 🤝 Open source
+
+<!-- live:oss -->
+| Repository | Contribution | Status |
+|---|---|---|
+| [**google-deepmind/formal-conjectures**](https://github.com/google-deepmind/formal-conjectures) ★1.4k | Attach machine-checked Lean 4 proofs (via Palomar) to formalized conjecture statements | ✅ [**10 merged**](https://github.com/google-deepmind/formal-conjectures/pulls?q=is%3Apr+author%3Ayooeonwoo+is%3Amerged) · 🟡 [33 in review](https://github.com/google-deepmind/formal-conjectures/pulls?q=is%3Apr+author%3Ayooeonwoo+is%3Aopen) |
+| [**lefttosolve2/open-math-agents**](https://github.com/lefttosolve2/open-math-agents) ★194 | Proofs and shorter proofs for the open-problem registry | ✅ [**49 merged**](https://github.com/lefttosolve2/open-math-agents/pulls?q=is%3Apr+author%3Ayooeonwoo+is%3Amerged) · 🟡 [2 in review](https://github.com/lefttosolve2/open-math-agents/pulls?q=is%3Apr+author%3Ayooeonwoo+is%3Aopen) |
+| [**vllm-project/vllm**](https://github.com/vllm-project/vllm) ★97.8k | [#70509](https://github.com/vllm-project/vllm/pull/70509) [Bugfix][Frontend] Return text/plain for audio response_format=text | 🟡 in review |
+| [**huggingface/transformers**](https://github.com/huggingface/transformers) ★169k | [#51411](https://github.com/huggingface/transformers/pull/51411) Fix recurrent state rollback on single-token linear-attention decode | 🟡 in review |
+| [**BerriAI/litellm**](https://github.com/BerriAI/litellm) ★64.1k | [#54965](https://github.com/BerriAI/litellm/pull/54965) fix(azure_ai): raise upstream error on SSE error event in stream | 🟡 in review |
+| [**leanprover-community/mathlib4**](https://github.com/leanprover-community/mathlib4) ★4.7k | [#46707](https://github.com/leanprover-community/mathlib4/pull/46707) feat(Probability/Combinatorics/BinomialRandomGraph): number of edges is binomial | 🟡 in review |
+<!-- /live:oss -->
+
+<!-- live:deepmind -->
+<details>
+<summary><b>All 10 merged <code>google-deepmind/formal-conjectures</code> PRs</b></summary>
+
+| PR | Merged (UTC) | Change |
+|---|---|---|
+| [#8612](https://github.com/google-deepmind/formal-conjectures/pull/8612) | 2026-11-29 18:23 | Link formal proof of AuslanderReiten.auslander_reiten.variants.normal |
+| [#8614](https://github.com/google-deepmind/formal-conjectures/pull/8614) | 2026-11-29 18:23 | feat(Arxiv/0805.3777): link formal proof of isGenericRank_cube |
+| [#8659](https://github.com/google-deepmind/formal-conjectures/pull/8659) | 2026-11-29 18:23 | feat(Wikipedia/SixStandardDeviations): link formal proof for `six_standard_deviations` |
+| [#8661](https://github.com/google-deepmind/formal-conjectures/pull/8661) | 2026-11-29 18:23 | feat(Wikipedia/WilfNumericalSemigroupConjecture): link formal proof for `wilf_conjecture_embedding_dim_le_three` |
+| [#8657](https://github.com/google-deepmind/formal-conjectures/pull/8657) | 2026-11-29 18:41 | feat(Wikipedia/Kakeya): link formal proof for `kakeya_finite` (Bukh–Chao 2021) |
+| [#8640](https://github.com/google-deepmind/formal-conjectures/pull/8640) | 2026-11-29 18:48 | Add formal_proof link for Green18.green_18.bmz_corners (PALOMAR-2026-11-29-000024) |
+| [#8613](https://github.com/google-deepmind/formal-conjectures/pull/8613) | 2026-11-29 18:50 | Link formal proof of Green54.green_54 |
+| [#8653](https://github.com/google-deepmind/formal-conjectures/pull/8653) | 2026-11-29 18:50 | feat(Arxiv/math.0301027): link formal proof for `cohomologyRing_finiteType_monoidAlgebra` (Evens–Venkov) |
+| [#8628](https://github.com/google-deepmind/formal-conjectures/pull/8628) | 2026-11-29 19:03 | Link Palomar formal proof for SmallCohenMacaulayModules dim <= 2 |
+| [#8627](https://github.com/google-deepmind/formal-conjectures/pull/8627) | 2026-11-29 19:14 | Link Palomar formal proof for Green82.green_82_lower_bound |
+
+</details>
+<!-- /live:deepmind -->
+
+## 🔭 Right now
+
+- ⚡ Tuning vLLM's CUDA hot paths (QK-norm, FP8 block quantization, RoPE) on H100 and B200
+- 🧮 Formalizing more published results in Lean 4 and registering them on Palomar
+- 🤝 Shepherding the PRs above through review
+
+## 🧰 Toolbox
+
+<p>
+<img alt="CUDA" src="https://img.shields.io/badge/CUDA-76B900?style=flat-square&logo=nvidia&logoColor=white">
+<img alt="PTX / SASS" src="https://img.shields.io/badge/PTX%20%2F%20SASS-1f2937?style=flat-square">
+<img alt="Nsight Compute" src="https://img.shields.io/badge/Nsight%20Compute-76B900?style=flat-square&logo=nvidia&logoColor=white">
+<img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
+<img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white">
+<img alt="Modal" src="https://img.shields.io/badge/Modal%20%C2%B7%20H100%20%2F%20B200-111827?style=flat-square">
+<img alt="Lean 4" src="https://img.shields.io/badge/Lean%204-312e81?style=flat-square">
+<img alt="Mathlib" src="https://img.shields.io/badge/Mathlib-5b21b6?style=flat-square">
+<img alt="vLLM" src="https://img.shields.io/badge/vLLM-0f172a?style=flat-square">
+<img alt="Transformers" src="https://img.shields.io/badge/Transformers-FFD21E?style=flat-square&logo=huggingface&logoColor=black">
+<img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white">
+</p>
+
+## 📫 Find me
+
+[ORCID 0009-0007-9145-8904](https://orcid.org/0009-0007-9145-8904) · [Palomar registry](https://palomar-registry.org/) · [GPU MODE](https://www.gpumode.com/leaderboard/541) (handle `wjdrka`) · [Upwork](https://www.upwork.com/freelancers/~01b3d85ce9a9d63d0c)
+
+<div align="center">
+<br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yooeonwoo/yooeonwoo/output/snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/yooeonwoo/yooeonwoo/output/snake-light.svg">
+  <img alt="Contribution graph eaten by a snake" src="https://raw.githubusercontent.com/yooeonwoo/yooeonwoo/output/snake-light.svg" width="100%">
+</picture>
+
+<!-- live:updated -->
+<sub>Live numbers 2026-11-30 11:09 KST · refreshed every 6 h by <a href=".github/workflows/refresh.yml">a GitHub Action</a> from the GPU MODE, GitHub, Palomar and ORCID public APIs.</sub>
+<!-- /live:updated -->
+
+</div>

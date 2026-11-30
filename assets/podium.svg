@@ -1,0 +1,161 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="612" viewBox="0 0 1200 612" role="img"
+     aria-label="GPU MODE leaderboard standings for wjdrka">
+  <title>GPU MODE leaderboard standings (wjdrka)</title>
+  <style>
+    .sans{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,'Apple SD Gothic Neo','Malgun Gothic',sans-serif} .mono{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace}
+    @media (prefers-reduced-motion: reduce){*{animation:none!important}}
+    .rise{transform-box:fill-box;transform-origin:50% 100%;animation:rise .9s cubic-bezier(.2,.8,.2,1) both}
+    @keyframes rise{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+    .pop{animation:pop .8s cubic-bezier(.2,.8,.2,1) both}
+    @keyframes pop{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+  </style>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#060a17"/><stop offset=".55" stop-color="#0c1230"/><stop offset="1" stop-color="#170d2b"/>
+    </linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" fill="none" stroke="#ffffff" stroke-opacity=".045"/>
+    </pattern>
+    <radialGradient id="glowA" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#2dd4bf" stop-opacity=".22"/><stop offset="1" stop-color="#2dd4bf" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#a855f7" stop-opacity=".22"/><stop offset="1" stop-color="#a855f7" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="frame"><rect width="1200" height="612" rx="24"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="612" fill="url(#bg)"/>
+    <rect width="1200" height="612" fill="url(#grid)"/>
+    <circle cx="144" cy="61" r="551" fill="url(#glowA)"/>
+    <circle cx="1080" cy="581" r="581" fill="url(#glowB)"/>
+  </g>
+  <rect x=".5" y=".5" width="1199" height="611" rx="24" fill="none" stroke="#ffffff" stroke-opacity=".09"/>
+  <defs>
+    <radialGradient id="medalp0" cx="35%" cy="30%" r="75%">
+      <stop offset="0" stop-color="#fff6cf"/><stop offset=".55" stop-color="#fbbf24"/><stop offset="1" stop-color="#b45309"/>
+    </radialGradient>
+    <linearGradient id="txtp0" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff6cf"/><stop offset=".6" stop-color="#fde68a"/><stop offset="1" stop-color="#fbbf24"/>
+    </linearGradient>
+    <linearGradient id="edgep0" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fbbf24" stop-opacity=".95"/><stop offset=".5" stop-color="#fbbf24" stop-opacity=".15"/>
+      <stop offset="1" stop-color="#fbbf24" stop-opacity=".6"/>
+    </linearGradient>
+    <linearGradient id="blockp0" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fbbf24" stop-opacity=".30"/><stop offset=".35" stop-color="#121a33"/>
+      <stop offset="1" stop-color="#0a0f20"/>
+    </linearGradient>
+    <linearGradient id="glowp0" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fbbf24" stop-opacity=".22"/><stop offset="1" stop-color="#fbbf24" stop-opacity="0"/>
+    </linearGradient><clipPath id="cardclipp0"><rect x="430" y="146" width="340" height="244" rx="18"/></clipPath><linearGradient id="sheen" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".16"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+    <radialGradient id="medalp1" cx="35%" cy="30%" r="75%">
+      <stop offset="0" stop-color="#ffffff"/><stop offset=".55" stop-color="#cbd5e1"/><stop offset="1" stop-color="#64748b"/>
+    </radialGradient>
+    <linearGradient id="txtp1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/><stop offset=".6" stop-color="#e2e8f0"/><stop offset="1" stop-color="#cbd5e1"/>
+    </linearGradient>
+    <linearGradient id="edgep1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#cbd5e1" stop-opacity=".95"/><stop offset=".5" stop-color="#cbd5e1" stop-opacity=".15"/>
+      <stop offset="1" stop-color="#cbd5e1" stop-opacity=".6"/>
+    </linearGradient>
+    <linearGradient id="blockp1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#cbd5e1" stop-opacity=".30"/><stop offset=".35" stop-color="#121a33"/>
+      <stop offset="1" stop-color="#0a0f20"/>
+    </linearGradient>
+    <linearGradient id="glowp1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#cbd5e1" stop-opacity=".22"/><stop offset="1" stop-color="#cbd5e1" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="medalp2" cx="35%" cy="30%" r="75%">
+      <stop offset="0" stop-color="#ffe4cc"/><stop offset=".55" stop-color="#fb923c"/><stop offset="1" stop-color="#9a3412"/>
+    </radialGradient>
+    <linearGradient id="txtp2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffe4cc"/><stop offset=".6" stop-color="#fdba74"/><stop offset="1" stop-color="#fb923c"/>
+    </linearGradient>
+    <linearGradient id="edgep2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fb923c" stop-opacity=".95"/><stop offset=".5" stop-color="#fb923c" stop-opacity=".15"/>
+      <stop offset="1" stop-color="#fb923c" stop-opacity=".6"/>
+    </linearGradient>
+    <linearGradient id="blockp2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fb923c" stop-opacity=".30"/><stop offset=".35" stop-color="#121a33"/>
+      <stop offset="1" stop-color="#0a0f20"/>
+    </linearGradient>
+    <linearGradient id="glowp2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fb923c" stop-opacity=".22"/><stop offset="1" stop-color="#fb923c" stop-opacity="0"/>
+    </linearGradient></defs>
+  <text class="mono" x="48" y="58" font-size="13" letter-spacing="3" fill="#7dd3fc">GPU MODE · KERNELBOT · PMPP_V2</text>
+  <text class="sans" x="48" y="98" font-size="31" font-weight="800" fill="#f8fafc">Podium on all three live leaderboards</text>
+  <g>
+    <rect x="1066" y="38" width="86" height="28" rx="14" fill="#22c55e" fill-opacity=".12" stroke="#22c55e" stroke-opacity=".6"/>
+    <circle cx="1085" cy="52" r="4.5" fill="#22c55e"/>
+    <circle cx="1085" cy="52" r="4.5" fill="none" stroke="#22c55e" stroke-width="2">
+      <animate attributeName="r" values="4.5;11" dur="1.8s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values=".9;0" dur="1.8s" repeatCount="indefinite"/></circle>
+    <text class="mono" x="1099" y="57" font-size="13" font-weight="700" fill="#86efac">LIVE</text>
+    <text class="mono" x="1152" y="90" font-size="12.5" fill="#94a3b8" text-anchor="end">updated 2026-11-30 11:09 KST</text>
+    <text class="mono" x="1152" y="112" font-size="12.5" fill="#64748b" text-anchor="end">handle on the board: wjdrka</text>
+  </g>
+    <g class="rise" style="animation-delay:0.15s">
+      <rect x="430" y="406" width="340" height="150" rx="12" fill="url(#blockp0)" stroke="url(#edgep0)" stroke-width="1.4"/>
+      <text class="sans" x="600.0" y="506.9" font-size="72" font-weight="900" text-anchor="middle" fill="url(#txtp0)" fill-opacity=".92">1</text>
+    </g>
+    <g class="pop" style="animation-delay:0.55s">
+      <rect x="430" y="146" width="340" height="244" rx="18" fill="#0a1022" stroke="url(#edgep0)" stroke-width="1.6"/>
+      <rect x="431" y="147" width="338" height="96" rx="17" fill="url(#glowp0)"/>
+      <circle cx="494" cy="214" r="38" fill="url(#medalp0)"/>
+      <circle cx="494" cy="214" r="30" fill="none" stroke="#ffffff" stroke-opacity=".5" stroke-width="1.5"/>
+      <text class="sans" x="494" y="225" font-size="30" font-weight="900" text-anchor="middle" fill="#1f2937">1</text>
+      <text class="mono" x="550" y="210" font-size="21" font-weight="700" fill="#f8fafc">prefixsum_v2</text>
+      <text class="sans" x="550" y="234" font-size="13.5" fill="#94a3b8">inclusive prefix sum · fp32</text>
+      <rect x="454" y="268" width="128" height="28" rx="14" fill="#76b900" fill-opacity=".12" stroke="#76b900" stroke-opacity=".75"/>
+      <text class="mono" x="518" y="287" font-size="12.5" font-weight="700" text-anchor="middle" fill="#a3e635">NVIDIA H100</text>
+      <text class="mono" x="596" y="287" font-size="14" fill="#cbd5e1">rank <tspan font-weight="700" fill="#f8fafc">1</tspan> of 31</text>
+      <text class="sans" x="454" y="350" font-size="52" font-weight="800" letter-spacing="-1" fill="url(#txtp0)">717.291<tspan font-size="22" font-weight="600" fill="#94a3b8" letter-spacing="0"> µs</tspan></text>
+      <text class="mono" x="454" y="376" font-size="12" fill="#64748b">lead over #2 · 0.395 µs  ·  #979165</text>
+      <g clip-path="url(#cardclipp0)"><rect y="146" width="150" height="244" fill="url(#sheen)" transform="skewX(-18)">
+        <animate attributeName="x" values="170;910;910" keyTimes="0;.4;1" dur="5.5s" repeatCount="indefinite"/></rect></g>
+      <path d="M542 163.0L544.2 169.8L551.0 172L544.2 174.2L542 181.0L539.8 174.2L533.0 172L539.8 169.8Z" fill="#fff7d6" opacity="0">
+        <animate attributeName="opacity" values="0;1;0" dur="2.4s" begin="0s" repeatCount="indefinite"/></path>
+      <path d="M452 251.7L453.54 256.46L458.3 258L453.54 259.54L452 264.3L450.46 259.54L445.7 258L450.46 256.46Z" fill="#fff7d6" opacity="0">
+        <animate attributeName="opacity" values="0;1;0" dur="2.4s" begin="0.8s" repeatCount="indefinite"/></path>
+      <path d="M538 245.05L539.21 248.79L542.95 250L539.21 251.21L538 254.95L536.79 251.21L533.05 250L536.79 248.79Z" fill="#fff7d6" opacity="0">
+        <animate attributeName="opacity" values="0;1;0" dur="2.4s" begin="1.6s" repeatCount="indefinite"/></path>
+    </g>
+    <g class="rise" style="animation-delay:0.33s">
+      <rect x="60" y="444" width="340" height="112" rx="12" fill="url(#blockp1)" stroke="url(#edgep1)" stroke-width="1.4"/>
+      <text class="sans" x="230.0" y="521.6" font-size="60" font-weight="900" text-anchor="middle" fill="url(#txtp1)" fill-opacity=".92">2</text>
+    </g>
+    <g class="pop" style="animation-delay:0.73s">
+      <rect x="60" y="184" width="340" height="244" rx="18" fill="#0a1022" stroke="url(#edgep1)" stroke-width="1.6"/>
+      <rect x="61" y="185" width="338" height="96" rx="17" fill="url(#glowp1)"/>
+      <circle cx="124" cy="252" r="38" fill="url(#medalp1)"/>
+      <circle cx="124" cy="252" r="30" fill="none" stroke="#ffffff" stroke-opacity=".5" stroke-width="1.5"/>
+      <text class="sans" x="124" y="263" font-size="30" font-weight="900" text-anchor="middle" fill="#1f2937">2</text>
+      <text class="mono" x="180" y="248" font-size="21" font-weight="700" fill="#f8fafc">histogram_v2</text>
+      <text class="sans" x="180" y="272" font-size="13.5" fill="#94a3b8">256-bin byte histogram</text>
+      <rect x="84" y="306" width="128" height="28" rx="14" fill="#76b900" fill-opacity=".12" stroke="#76b900" stroke-opacity=".75"/>
+      <text class="mono" x="148" y="325" font-size="12.5" font-weight="700" text-anchor="middle" fill="#a3e635">NVIDIA H100</text>
+      <text class="mono" x="226" y="325" font-size="14" fill="#cbd5e1">rank <tspan font-weight="700" fill="#f8fafc">2</tspan> of 32</text>
+      <text class="sans" x="84" y="388" font-size="52" font-weight="800" letter-spacing="-1" fill="url(#txtp1)">11.077<tspan font-size="22" font-weight="600" fill="#94a3b8" letter-spacing="0"> µs</tspan></text>
+      <text class="mono" x="84" y="414" font-size="12" fill="#64748b">lead over #3 · 0.210 µs  ·  #979123</text>
+    </g>
+    <g class="rise" style="animation-delay:0.51s">
+      <rect x="800" y="472" width="340" height="84" rx="12" fill="url(#blockp2)" stroke="url(#edgep2)" stroke-width="1.4"/>
+      <text class="sans" x="970.0" y="532.7" font-size="52" font-weight="900" text-anchor="middle" fill="url(#txtp2)" fill-opacity=".92">3</text>
+    </g>
+    <g class="pop" style="animation-delay:0.91s">
+      <rect x="800" y="212" width="340" height="244" rx="18" fill="#0a1022" stroke="url(#edgep2)" stroke-width="1.6"/>
+      <rect x="801" y="213" width="338" height="96" rx="17" fill="url(#glowp2)"/>
+      <circle cx="864" cy="280" r="38" fill="url(#medalp2)"/>
+      <circle cx="864" cy="280" r="30" fill="none" stroke="#ffffff" stroke-opacity=".5" stroke-width="1.5"/>
+      <text class="sans" x="864" y="291" font-size="30" font-weight="900" text-anchor="middle" fill="#1f2937">3</text>
+      <text class="mono" x="920" y="276" font-size="21" font-weight="700" fill="#f8fafc">grayscale_v2</text>
+      <text class="sans" x="920" y="300" font-size="13.5" fill="#94a3b8">RGB → grayscale · fp32</text>
+      <rect x="824" y="334" width="128" height="28" rx="14" fill="#76b900" fill-opacity=".12" stroke="#76b900" stroke-opacity=".75"/>
+      <text class="mono" x="888" y="353" font-size="12.5" font-weight="700" text-anchor="middle" fill="#a3e635">NVIDIA B200</text>
+      <text class="mono" x="966" y="353" font-size="14" fill="#cbd5e1">rank <tspan font-weight="700" fill="#f8fafc">3</tspan> of 53</text>
+      <text class="sans" x="824" y="416" font-size="52" font-weight="800" letter-spacing="-1" fill="url(#txtp2)">589.845<tspan font-size="22" font-weight="600" fill="#94a3b8" letter-spacing="0"> µs</tspan></text>
+      <text class="mono" x="824" y="442" font-size="12" fill="#64748b">lead over #4 · 0.487 µs  ·  #979179</text>
+    </g>
+  <text class="mono" x="48" y="590" font-size="12.5" fill="#64748b">hand-written CUDA/PTX · timed by GPU MODE's eval harness with cold L2 · source: gpumode.com public API</text>
+</svg>

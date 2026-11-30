@@ -1,0 +1,976 @@
+{
+ "github": {
+  "contributions_year": 727,
+  "ext_merged": 59,
+  "ext_open": 42,
+  "fc_links": {
+   "8612": [
+    "PALOMAR-2026-11-28-000081"
+   ],
+   "8613": [
+    "PALOMAR-2026-11-28-000082"
+   ],
+   "8614": [
+    "PALOMAR-2026-11-28-000095"
+   ],
+   "8627": [
+    "PALOMAR-2026-11-28-000098"
+   ],
+   "8628": [
+    "PALOMAR-2026-11-28-000099"
+   ],
+   "8640": [
+    "PALOMAR-2026-11-29-000024"
+   ],
+   "8653": [
+    "PALOMAR-2026-11-29-000031"
+   ],
+   "8657": [
+    "PALOMAR-2026-11-29-000035"
+   ],
+   "8659": [
+    "PALOMAR-2026-11-29-000042"
+   ],
+   "8661": [
+    "PALOMAR-2026-11-29-000048"
+   ]
+  },
+  "fc_merged": 10,
+  "fc_merged_list": [
+   {
+    "merged_at": "2026-11-29T18:23:48Z",
+    "number": 8612,
+    "title": "Link formal proof of AuslanderReiten.auslander_reiten.variants.normal",
+    "url": "https://github.com/google-deepmind/formal-conjectures/pull/8612"
+   },
+   {
+    "merged_at": "2026-11-29T18:23:48Z",
+    "number": 8614,
+    "title": "feat(Arxiv/0805.3777): link formal proof of isGenericRank_cube",
+    "url": "https://github.com/google-deepmind/formal-conjectures/pull/8614"
+   },
+   {
+    "merged_at": "2026-11-29T18:23:48Z",
+    "number": 8659,
+    "title": "feat(Wikipedia/SixStandardDeviations): link formal proof for `six_standard_deviations`",
+    "url": "https://github.com/google-deepmind/formal-conjectures/pull/8659"
+   },
+   {
+    "merged_at": "2026-11-29T18:23:48Z",
+    "number": 8661,
+    "title": "feat(Wikipedia/WilfNumericalSemigroupConjecture): link formal proof for `wilf_conjecture_embedding_dim_le_three`",
+    "url": "https://github.com/google-deepmind/formal-conjectures/pull/8661"
+   },
+   {
+    "merged_at": "2026-11-29T18:41:03Z",
+    "number": 8657,
+    "title": "feat(Wikipedia/Kakeya): link formal proof for `kakeya_finite` (Bukh–Chao 2021)",
+    "url": "https://github.com/google-deepmind/formal-conjectures/pull/8657"
+   },
+   {
+    "merged_at": "2026-11-29T18:48:12Z",
+    "number": 8640,
+    "title": "Add formal_proof link for Green18.green_18.bmz_corners (PALOMAR-2026-11-29-000024)",
+    "url": "https://github.com/google-deepmind/formal-conjectures/pull/8640"
+   },
+   {
+    "merged_at": "2026-11-29T18:50:47Z",
+    "number": 8613,
+    "title": "Link formal proof of Green54.green_54",
+    "url": "https://github.com/google-deepmind/formal-conjectures/pull/8613"
+   },
+   {
+    "merged_at": "2026-11-29T18:50:47Z",
+    "number": 8653,
+    "title": "feat(Arxiv/math.0301027): link formal proof for `cohomologyRing_finiteType_monoidAlgebra` (Evens–Venkov)",
+    "url": "https://github.com/google-deepmind/formal-conjectures/pull/8653"
+   },
+   {
+    "merged_at": "2026-11-29T19:03:32Z",
+    "number": 8628,
+    "title": "Link Palomar formal proof for SmallCohenMacaulayModules dim <= 2",
+    "url": "https://github.com/google-deepmind/formal-conjectures/pull/8628"
+   },
+   {
+    "merged_at": "2026-11-29T19:14:51Z",
+    "number": 8627,
+    "title": "Link Palomar formal proof for Green82.green_82_lower_bound",
+    "url": "https://github.com/google-deepmind/formal-conjectures/pull/8627"
+   }
+  ],
+  "fc_open": 33,
+  "lean_repos": 147,
+  "oma_merged": 49,
+  "oma_open": 2,
+  "own_repos": 173,
+  "public_repos": 214,
+  "stars": {
+   "google-deepmind/formal-conjectures": 1435,
+   "lefttosolve2/open-math-agents": 194
+  },
+  "watched_prs": [
+   {
+    "number": 70509,
+    "repo": "vllm-project/vllm",
+    "stars": 97843,
+    "state": "open",
+    "title": "[Bugfix][Frontend] Return text/plain for audio response_format=text",
+    "url": "https://github.com/vllm-project/vllm/pull/70509"
+   },
+   {
+    "number": 51411,
+    "repo": "huggingface/transformers",
+    "stars": 169389,
+    "state": "open",
+    "title": "Fix recurrent state rollback on single-token linear-attention decode",
+    "url": "https://github.com/huggingface/transformers/pull/51411"
+   },
+   {
+    "number": 54965,
+    "repo": "BerriAI/litellm",
+    "stars": 64134,
+    "state": "open",
+    "title": "fix(azure_ai): raise upstream error on SSE error event in stream",
+    "url": "https://github.com/BerriAI/litellm/pull/54965"
+   },
+   {
+    "number": 46707,
+    "repo": "leanprover-community/mathlib4",
+    "stars": 4715,
+    "state": "open",
+    "title": "feat(Probability/Combinatorics/BinomialRandomGraph): number of edges is binomial",
+    "url": "https://github.com/leanprover-community/mathlib4/pull/46707"
+   }
+  ]
+ },
+ "gpumode": {
+  "boards": [
+   {
+    "desc": "inclusive prefix sum · fp32",
+    "field": 31,
+    "gap_us": null,
+    "gpu": "H100",
+    "id": 541,
+    "lead_us": 0.39468208948767114,
+    "name": "prefixsum_v2",
+    "rank": 1,
+    "score_us": 717.2906597455343,
+    "submission_id": 979165,
+    "url": "https://www.gpumode.com/leaderboard/541"
+   },
+   {
+    "desc": "256-bin byte histogram",
+    "field": 32,
+    "gap_us": 2.184320027008652,
+    "gpu": "H100",
+    "id": 539,
+    "lead_us": 0.2095999103039497,
+    "name": "histogram_v2",
+    "rank": 2,
+    "score_us": 11.076800050213933,
+    "submission_id": 979123,
+    "url": "https://www.gpumode.com/leaderboard/539"
+   },
+   {
+    "desc": "RGB → grayscale · fp32",
+    "field": 53,
+    "gap_us": 0.36570004054473865,
+    "gpu": "B200",
+    "id": 538,
+    "lead_us": 0.48711068100393706,
+    "name": "grayscale_v2",
+    "rank": 3,
+    "score_us": 589.845339457194,
+    "submission_id": 979179,
+    "url": "https://www.gpumode.com/leaderboard/538"
+   }
+  ]
+ },
+ "orcid": {
+  "doi_links": {
+   "10.5281/zenodo.24625491": {
+    "doi": "10.5281/zenodo.24625491",
+    "repo": "yooeonwoo/inscribed-square-c2-lean"
+   },
+   "10.5281/zenodo.24642377": {
+    "concept": true,
+    "doi": "10.5281/zenodo.24642377"
+   },
+   "10.5281/zenodo.24642378": {
+    "doi": "10.5281/zenodo.24642378",
+    "palomar": "PALOMAR-2026-11-28-000065"
+   },
+   "10.5281/zenodo.24642415": {
+    "concept": true,
+    "doi": "10.5281/zenodo.24642415"
+   },
+   "10.5281/zenodo.24642416": {
+    "doi": "10.5281/zenodo.24642416",
+    "palomar": "PALOMAR-2026-11-28-000081"
+   },
+   "10.5281/zenodo.24642419": {
+    "concept": true,
+    "doi": "10.5281/zenodo.24642419"
+   },
+   "10.5281/zenodo.24642420": {
+    "doi": "10.5281/zenodo.24642420",
+    "palomar": "PALOMAR-2026-11-28-000102"
+   },
+   "10.5281/zenodo.24642421": {
+    "concept": true,
+    "doi": "10.5281/zenodo.24642421"
+   },
+   "10.5281/zenodo.24642422": {
+    "doi": "10.5281/zenodo.24642422",
+    "palomar": "PALOMAR-2026-11-28-000104"
+   },
+   "10.5281/zenodo.24642423": {
+    "concept": true,
+    "doi": "10.5281/zenodo.24642423"
+   },
+   "10.5281/zenodo.24642424": {
+    "doi": "10.5281/zenodo.24642424",
+    "palomar": "PALOMAR-2026-11-28-000055"
+   },
+   "10.5281/zenodo.24642425": {
+    "concept": true,
+    "doi": "10.5281/zenodo.24642425"
+   },
+   "10.5281/zenodo.24642426": {
+    "doi": "10.5281/zenodo.24642426",
+    "palomar": "PALOMAR-2026-11-28-000082"
+   },
+   "10.5281/zenodo.24642427": {
+    "concept": true,
+    "doi": "10.5281/zenodo.24642427"
+   },
+   "10.5281/zenodo.24642428": {
+    "doi": "10.5281/zenodo.24642428",
+    "palomar": "PALOMAR-2026-11-28-000098"
+   },
+   "10.5281/zenodo.24642430": {
+    "concept": true,
+    "doi": "10.5281/zenodo.24642430"
+   },
+   "10.5281/zenodo.24642431": {
+    "doi": "10.5281/zenodo.24642431",
+    "palomar": "PALOMAR-2026-11-29-000016"
+   },
+   "10.5281/zenodo.24642432": {
+    "concept": true,
+    "doi": "10.5281/zenodo.24642432"
+   },
+   "10.5281/zenodo.24642433": {
+    "doi": "10.5281/zenodo.24642433",
+    "palomar": "PALOMAR-2026-11-28-000045"
+   },
+   "10.5281/zenodo.24642434": {
+    "concept": true,
+    "doi": "10.5281/zenodo.24642434"
+   },
+   "10.5281/zenodo.24642435": {
+    "doi": "10.5281/zenodo.24642435",
+    "palomar": "PALOMAR-2026-11-28-000066"
+   },
+   "10.5281/zenodo.24642436": {
+    "concept": true,
+    "doi": "10.5281/zenodo.24642436"
+   },
+   "10.5281/zenodo.24642437": {
+    "doi": "10.5281/zenodo.24642437",
+    "palomar": "PALOMAR-2026-11-28-000099"
+   },
+   "10.5281/zenodo.24642438": {
+    "concept": true,
+    "doi": "10.5281/zenodo.24642438"
+   },
+   "10.5281/zenodo.24642439": {
+    "doi": "10.5281/zenodo.24642439",
+    "palomar": "PALOMAR-2026-11-28-000095"
+   }
+  },
+  "dois": 13,
+  "works": [
+   {
+    "dois": [
+     "10.5281/zenodo.24642416",
+     "10.5281/zenodo.24642415"
+    ],
+    "title": "Auslander–Reiten Conjecture for Commutative Noetherian Normal Domains (Kimura 2023/2026) in Lean 4"
+   },
+   {
+    "dois": [
+     "10.5281/zenodo.24642424",
+     "10.5281/zenodo.24642423"
+    ],
+    "title": "Ben Green's Open Problem 16: Schoen–Sisask Upper Bound in Lean 4"
+   },
+   {
+    "dois": [
+     "10.5281/zenodo.24642426",
+     "10.5281/zenodo.24642425"
+    ],
+    "title": "Ben Green's Open Problem 54 (Talagrand's Convexity Conjecture; Hua–Song–Tudose 2026) in Lean 4"
+   },
+   {
+    "dois": [
+     "10.5281/zenodo.24642428",
+     "10.5281/zenodo.24642427"
+    ],
+    "title": "Ben Green's Open Problem 82 (Littlewood's Cosine Polynomial Zero Lower Bound; Bedert 2025) in Lean 4"
+   },
+   {
+    "dois": [
+     "10.5281/zenodo.24642420",
+     "10.5281/zenodo.24642419"
+    ],
+    "title": "Erdős Problem 503 in ℝ² (Kelly's Theorem on Planar Isosceles Sets, 1947) in Lean 4"
+   },
+   {
+    "dois": [
+     "10.5281/zenodo.24642422",
+     "10.5281/zenodo.24642421"
+    ],
+    "title": "Erdős Problem 503 in ℝ³ (Croft's Theorem on 3D Isosceles Sets, 1962) in Lean 4"
+   },
+   {
+    "dois": [
+     "10.5281/zenodo.24642439",
+     "10.5281/zenodo.24642438"
+    ],
+    "title": "Generic Rank of Complex Cubic Tensors (Lickteig 1985) in Lean 4"
+   },
+   {
+    "dois": [
+     "10.5281/zenodo.24642431",
+     "10.5281/zenodo.24642430"
+    ],
+    "title": "Kaplansky's Direct Finiteness Theorem in Characteristic Zero in Lean 4"
+   },
+   {
+    "dois": [
+     "10.5281/zenodo.24642433",
+     "10.5281/zenodo.24642432"
+    ],
+    "title": "Maxwell's Conjecture for Three Point Charges of Equal Magnitudes (Tsai 2015) in Lean 4"
+   },
+   {
+    "dois": [
+     "10.5281/zenodo.24642435",
+     "10.5281/zenodo.24642434"
+    ],
+    "title": "Pierce–Birkhoff Conjecture in Dimension Two (Mahé 1984) in Lean 4"
+   },
+   {
+    "dois": [
+     "10.5281/zenodo.24642437",
+     "10.5281/zenodo.24642436"
+    ],
+    "title": "Small Cohen-Macaulay Modules in Dimension at Most Two in Lean 4"
+   },
+   {
+    "dois": [
+     "10.5281/zenodo.24642378",
+     "10.5281/zenodo.24642377"
+    ],
+    "title": "Zariski Cancellation Problem in Dimension Two over an Arbitrary Field in Lean 4"
+   },
+   {
+    "dois": [
+     "10.5281/zenodo.24625491"
+    ],
+    "title": "Inscribed Square Problem for C² Jordan Curves: Lean 4 Formalization"
+   }
+  ]
+ },
+ "palomar": {
+  "count": 70,
+  "entries": [
+   {
+    "id": "PALOMAR-2026-11-28-000038",
+    "published_at": "2026-11-28T10:28:26Z",
+    "repo": "yooeonwoo/inscribed-square-c2-lean",
+    "title": "Toeplitz Inscribed Square Problem for C^2 Jordan Curves (Stromquist 1989) in Lean 4",
+    "trust": "high",
+    "version": 1
+   },
+   {
+    "id": "PALOMAR-2026-11-28-000045",
+    "published_at": "2026-11-28T13:06:26Z",
+    "repo": "yooeonwoo/maxwell-three-equal-charges-lean",
+    "title": "Maxwell's Conjecture for Three Point Charges of Equal Magnitudes (Tsai 2015) in Lean 4",
+    "trust": "high",
+    "version": 1
+   },
+   {
+    "id": "PALOMAR-2026-11-28-000055",
+    "published_at": "2026-11-28T14:54:39Z",
+    "repo": "yooeonwoo/green-open-problem-16-lean",
+    "title": "Ben Green's Open Problem 16: Schoen–Sisask Upper Bound in Lean 4",
+    "trust": "high",
+    "version": 1
+   },
+   {
+    "id": "PALOMAR-2026-11-28-000065",
+    "published_at": "2026-11-28T16:38:26Z",
+    "repo": "yooeonwoo/zariski-cancellation-dim2-lean",
+    "title": "Zariski Cancellation Problem in Dimension Two over an Arbitrary Field in Lean 4",
+    "trust": "high",
+    "version": 1
+   },
+   {
+    "id": "PALOMAR-2026-11-28-000066",
+    "published_at": "2026-11-28T16:45:26Z",
+    "repo": "yooeonwoo/pierce-birkhoff-dim2-lean",
+    "title": "Pierce–Birkhoff Conjecture in Dimension Two (Mahé 1984) in Lean 4",
+    "trust": "high",
+    "version": 1
+   },
+   {
+    "id": "PALOMAR-2026-11-28-000081",
+    "published_at": "2026-11-28T18:50:03Z",
+    "repo": "yooeonwoo/auslander-reiten-normal-lean",
+    "title": "Auslander–Reiten Conjecture for Commutative Noetherian Normal Domains (Kimura 2023/2026) in Lean 4",
+    "trust": "high",
+    "version": 1
+   },
+   {
+    "id": "PALOMAR-2026-11-28-000082",
+    "published_at": "2026-11-28T18:56:16Z",
+    "repo": "yooeonwoo/green-open-problem-54-lean",
+    "title": "Ben Green's Open Problem 54 (Talagrand's Convexity Conjecture; Hua–Song–Tudose 2026) in Lean 4",
+    "trust": "high",
+    "version": 1
+   },
+   {
+    "id": "PALOMAR-2026-11-28-000095",
+    "published_at": "2026-11-28T20:34:09Z",
+    "repo": "yooeonwoo/tensor-rank-cube-lean",
+    "title": "Generic Rank of Complex Cubic Tensors (Lickteig 1985) in Lean 4",
+    "trust": "high",
+    "version": 1
+   },
+   {
+    "id": "PALOMAR-2026-11-28-000098",
+    "published_at": "2026-11-28T20:54:26Z",
+    "repo": "yooeonwoo/green-open-problem-82-lean",
+    "title": "Ben Green's Open Problem 82 (Littlewood's Cosine Polynomial Zero Lower Bound; Bedert 2025) in Lean 4",
+    "trust": "high",
+    "version": 1
+   },
+   {
+    "id": "PALOMAR-2026-11-28-000099",
+    "published_at": "2026-11-28T20:58:59Z",
+    "repo": "yooeonwoo/small-cohen-macaulay-dim2-lean",
+    "title": "Small Cohen-Macaulay Modules in Dimension at Most Two in Lean 4",
+    "trust": "high",
+    "version": 1
+   },
+   {
+    "id": "PALOMAR-2026-11-28-000102",
+    "published_at": "2026-11-28T21:22:08Z",
+    "repo": "yooeonwoo/erdos-503-r2-lean",
+    "title": "Erdős Problem 503 in ℝ² (Kelly's Theorem on Planar Isosceles Sets, 1947) in Lean 4",
+    "trust": "high",
+    "version": 1
+   },
+   {
+    "id": "PALOMAR-2026-11-28-000104",
+    "published_at": "2026-11-28T21:34:04Z",
+    "repo": "yooeonwoo/erdos-503-r3-lean",
+    "title": "Erdős Problem 503 in ℝ³ (Croft's Theorem on 3D Isosceles Sets, 1962) in Lean 4",
+    "trust": "high",
+    "version": 1
+   },
+   {
+    "id": "PALOMAR-2026-11-29-000016",
+    "published_at": "2026-11-29T02:31:26Z",
+    "repo": "yooeonwoo/kaplansky-direct-finiteness-char0-lean",
+    "title": "Kaplansky's Direct Finiteness Theorem in Characteristic Zero in Lean 4",
+    "trust": "high",
+    "version": 1
+   },
+   {
+    "id": "PALOMAR-2026-11-29-000024",
+    "published_at": "2026-11-29T03:41:07Z",
+    "repo": "yooeonwoo/green-open-problem-18-bmz-lean",
+    "title": "Ben Green's Open Problem 18: Solymosi's (2013) BMZ Corners Theorem in Lean 4",
+    "trust": "high",
+    "version": 1
+   },
+   {
+    "id": "PALOMAR-2026-11-29-000025",
+    "published_at": "2026-11-29T04:10:19Z",
+    "repo": "yooeonwoo/union-closed-yu-lean",
+    "title": "Union-Closed Sets Conjecture: Yu's (2023) 0.38234 Bound in Lean 4",
+    "trust": "high",
+    "version": 1
+   },
+   {
+    "id": "PALOMAR-2026-11-29-000026",
+    "published_at": "2026-11-29T04:23:24Z",
+    "repo": "yooeonwoo/moreira-monochromatic-sum-product-lean",
+    "title": "Moreira's Monochromatic Sum-Product Theorem (Ann. of Math. 2017) in Lean 4",
+    "trust": "high",
+    "version": 1
+   },
+   {
+    "id": "PALOMAR-2026-11-29-000027",
+    "published_at": "2026-11-29T04:28:57Z",
+    "repo": "yooeonwoo/bruck-ryser-lean",
+    "title": "The Bruck–Ryser Theorem (1949) for Finite Projective Planes in Lean 4",
+    "trust": "high",
+    "version": 1
+   },
+   {
+    "id": "PALOMAR-2026-11-29-000028",
+    "published_at": "2026-11-29T04:33:26Z",
+    "repo": "yooeonwoo/erdos-148-lower-bound-lean",
+    "title": "Erdős Problem 148: Double Exponential Lower Bound for Egyptian Fractions in Lean 4",
+    "trust": "high",
+    "version": 1
+   },
+   {
+    "id": "PALOMAR-2026-11-29-000029",
+    "published_at": "2026-11-29T04:38:11Z",
+    "repo": "yooeonwoo/erdos-628-k5-lean",
+    "title": "Erdős Problem 628 (k = 5, a = b = 3): Brown–Jung Theorem (1969) in Lean 4",
+    "trust": "high",
+    "version": 1
+   },
+   {
+    "id": "PALOMAR-2026-11-29-000031",
+    "published_at": "2026-11-29T05:11:13Z",
+    "repo": "yooeonwoo/evens-venkov-lean",
+    "title": "The Evens–Venkov Theorem (Finite Generation of Group Cohomology) in Lean 4",
+    "trust": "high",
+    "version": 1
+   },
+   {
+    "id": "PALOMAR-2026-11-29-000032",
+    "published_at": "2026-11-29T05:32:43Z",
+    "repo": "yooeonwoo/erdos-628-alpha2-lean",
+    "title": "Erdős Problem 628 (Independence Number 2): BKPS Theorem (2009) in Lean 4",
+    "trust": "high",
+    "version": 1
+   },
+   {
+    "id": "PALOMAR-2026-11-29-000035",
+    "published_at": "2026-11-29T06:21:20Z",
+    "repo": "yooeonwoo/kakeya-finite-lean",
+    "title": "Sharp Finite-Field Kakeya Bound (Bukh–Chao 2021) in Lean 4",
+    "trust": "high",
+    "version": 1
+   },
+   {
+    "id": "PALOMAR-2026-11-29-000037",
+    "published_at": "2026-11-29T06:48:14Z",
+    "repo": "yooeonwoo/hajos-catlin-lean",
+    "title": "Catlin's Counterexamples to Hajós' Conjecture (k >= 7) in Lean 4",
+    "trust": "high",
+    "version": 1
+   },
+   {
+    "id": "PALOMAR-2026-11-29-000038",
+    "published_at": "2026-11-29T07:01:24Z",
+    "repo": "yooeonwoo/erdos-box-4d-lean",
+    "title": "A 19/5 lower bound for the four-dimensional Erdős box problem in Lean 4",
+    "trust": "high",
+    "version": 1
+   },
+   {
+    "id": "PALOMAR-2026-11-29-000039",
+    "published_at": "2026-11-29T07:10:11Z",
+    "repo": "yooeonwoo/eff-cover-free-lean",
+    "title": "The Strong Erdős–Frankl–Füredi Cover-Free Conjecture (Hu–Zhang 2026) in Lean 4",
+    "trust": "high",
+    "version": 1
+   },
+   {
+    "id": "PALOMAR-2026-11-29-000040",
+    "published_at": "2026-11-29T07:14:18Z",
+    "repo": "yooeonwoo/blackburn-non-overlapping-lean",
+    "title": "Blackburn’s conjecture on non-overlapping codes in Lean 4",
+    "trust": "high",
+    "version": 1
+   },
+   {
+    "id": "PALOMAR-2026-11-29-000041",
+    "published_at": "2026-11-29T07:19:01Z",
+    "repo": "yooeonwoo/hajos-conjecture-disproof-lean",
+    "title": "Disproof of Hajós' Conjecture (Catlin 1979) in Lean 4",
+    "trust": "high",
+    "version": 1
+   },
+   {
+    "id": "PALOMAR-2026-11-29-000042",
+    "published_at": "2026-11-29T07:30:39Z",
+    "repo": "yooeonwoo/spencer-six-standard-deviations-lean",
+    "title": "Six Standard Deviations Suffice (Spencer 1985) in Lean 4",
+    "trust": "high",
+    "version": 1
+   },
+   {
+    "id": "PALOMAR-2026-11-29-000045",
+    "published_at": "2026-11-29T07:51:53Z",
+    "repo": "yooeonwoo/kaplansky-unit-conjecture-disproof-lean",
+    "title": "Disproof of Kaplansky's Unit Conjecture in Every Characteristic (Murray 2021 & Gardam 2024) in Lean 4",
+    "trust": "high",
+    "version": 1
+   },
+   {
+    "id": "PALOMAR-2026-11-29-000046",
+    "published_at": "2026-11-29T07:56:18Z",
+    "repo": "yooeonwoo/hedetniemi-shitov-lean",
+    "title": "Disproof of Hedetniemi's Conjecture (Shitov 2019) in Lean 4",
+    "trust": "high",
+    "version": 1
+   },
+   {
+    "id": "PALOMAR-2026-11-29-000047",
+    "published_at": "2026-11-29T08:06:56Z",
+    "repo": "yooeonwoo/erdos-503-blokhuis-lean",
+    "title": "Erdős Problem 503: Blokhuis's Upper Bound for Isosceles Sets in ℝⁿ (1984) in Lean 4",
+    "trust": "high",
+    "version": 1
+   },
+   {
+    "id": "PALOMAR-2026-11-29-000048",
+    "published_at": "2026-11-29T08:19:34Z",
+    "repo": "yooeonwoo/wilf-dim3-lean",
+    "title": "Wilf's Conjecture for Embedding Dimension at Most Three (Fröberg–Gottlieb–Häggkvist 1987) in Lean 4",
+    "trust": "high",
+    "version": 1
+   },
+   {
+    "id": "PALOMAR-2026-11-29-000050",
+    "published_at": "2026-11-29T08:32:27Z",
+    "repo": "yooeonwoo/hajos-dirac-lean",
+    "title": "Dirac's Theorem on K_4 Subdivisions (Hajós' Conjecture for k <= 4) in Lean 4",
+    "trust": "high",
+    "version": 1
+   },
+   {
+    "id": "PALOMAR-2026-11-29-000051",
+    "published_at": "2026-11-29T08:36:36Z",
+    "repo": "yooeonwoo/erdos-118-larson-lean",
+    "title": "Erdős Problem 118 and Larson's Ordinal Partition Theorem at ω^(ω²) in Lean 4",
+    "trust": "high",
+    "version": 1
+   },
+   {
+    "id": "PALOMAR-2026-11-29-000053",
+    "published_at": "2026-11-29T09:00:06Z",
+    "repo": "yooeonwoo/kelly-tree-reconstruction-lean",
+    "title": "Kelly's Tree Reconstruction Theorem (1957) in Lean 4",
+    "trust": "high",
+    "version": 1
+   },
+   {
+    "id": "PALOMAR-2026-11-29-000054",
+    "published_at": "2026-11-29T09:05:27Z",
+    "repo": "yooeonwoo/lehmer-mahler-measure-lean",
+    "title": "Smyth's Theorem and Odd-Coefficient Non-Reciprocal Mahler Measure Bounds in Lean 4",
+    "trust": "high",
+    "version": 1
+   },
+   {
+    "id": "PALOMAR-2026-11-29-000055",
+    "published_at": "2026-11-29T09:11:08Z",
+    "repo": "yooeonwoo/hedetniemi-el-zahar-sauer-lean",
+    "title": "El-Zahar–Sauer Theorem (1985): Hedetniemi's Conjecture for Chromatic Number at Most 4 in Lean 4",
+    "trust": "high",
+    "version": 1
+   },
+   {
+    "id": "PALOMAR-2026-11-29-000056",
+    "published_at": "2026-11-29T09:16:43Z",
+    "repo": "yooeonwoo/erdos-148-upper-bound-lean",
+    "title": "Upper Bound for Erdős Problem 148 (Elsholtz–Planitzer 2021) in Lean 4",
+    "trust": "high",
+    "version": 1
+   },
+   {
+    "id": "PALOMAR-2026-11-29-000057",
+    "published_at": "2026-11-29T09:29:57Z",
+    "repo": "yooeonwoo/borsuk-4d-nine-parts-lean",
+    "title": "Lassak's 9-Part Borsuk Cover in R^4 in Lean 4",
+    "trust": "high",
+    "version": 1
+   },
+   {
+    "id": "PALOMAR-2026-11-29-000058",
+    "published_at": "2026-11-29T09:44:58Z",
+    "repo": "yooeonwoo/sierksma-seven-points-lean",
+    "title": "Sierksma's conjecture for seven points in the plane",
+    "trust": "high",
+    "version": 1
+   },
+   {
+    "id": "PALOMAR-2026-11-29-000060",
+    "published_at": "2026-11-29T10:10:21Z",
+    "repo": "yooeonwoo/spectral-radius-perturbation-lean",
+    "title": "A Perturbation Inequality for the Spectral Radius of a Graph (Guo–Wang–Li Conjecture) in Lean 4",
+    "trust": "high",
+    "version": 1
+   },
+   {
+    "id": "PALOMAR-2026-11-29-000062",
+    "published_at": "2026-11-29T10:19:27Z",
+    "repo": "yooeonwoo/erdos-box-3d-lean",
+    "title": "The Three-Dimensional Erdős Box Problem Has Exponent 11/4 in Lean 4",
+    "trust": "high",
+    "version": 1
+   },
+   {
+    "id": "PALOMAR-2026-11-29-000063",
+    "published_at": "2026-11-29T10:32:37Z",
+    "repo": "yooeonwoo/tree-apices-commonality-lean",
+    "title": "Ramsey multiplicity of apices of trees and forests",
+    "trust": "high",
+    "version": 1
+   },
+   {
+    "id": "PALOMAR-2026-11-29-000065",
+    "published_at": "2026-11-29T10:59:19Z",
+    "repo": "yooeonwoo/sidorenko-conjecture-cases-lean",
+    "title": "Classic Finite and Graphon Cases of Sidorenko's Conjecture (Trees, Paths, Even Cycles, Complete Bipartite Graphs) in Lean 4",
+    "trust": "high",
+    "version": 1
+   },
+   {
+    "id": "PALOMAR-2026-11-29-000066",
+    "published_at": "2026-11-29T11:21:52Z",
+    "repo": "yooeonwoo/gao-gu-catalan-lean",
+    "title": "Counterexamples to a Conjecture of Gao and Gu on Weighted Catalan Numbers in Lean 4",
+    "trust": "high",
+    "version": 1
+   },
+   {
+    "id": "PALOMAR-2026-11-29-000069",
+    "published_at": "2026-11-29T11:47:48Z",
+    "repo": "yooeonwoo/green-open-problem-91-lean",
+    "title": "Friendly Bisections of Random Graphs G(n, 1/2) (Green's Open Problem 91 / FKNSS 2022) in Lean 4",
+    "trust": "high",
+    "version": 1
+   },
+   {
+    "id": "PALOMAR-2026-11-29-000070",
+    "published_at": "2026-11-29T12:01:49Z",
+    "repo": "yooeonwoo/erdos-sos-digraphs-lean",
+    "title": "Erdős–Sós for digraphs",
+    "trust": "high",
+    "version": 1
+   },
+   {
+    "id": "PALOMAR-2026-11-29-000071",
+    "published_at": "2026-11-29T12:51:31Z",
+    "repo": "yooeonwoo/becker-conjecture-lean",
+    "title": "Becker's Conjecture on Compositions of Higher Degree Diagonal Forms in Lean 4",
+    "trust": "high",
+    "version": 1
+   },
+   {
+    "id": "PALOMAR-2026-11-29-000080",
+    "published_at": "2026-11-29T14:25:31Z",
+    "repo": "yooeonwoo/erdos-similarity-yip-lean",
+    "title": "The Erdős similarity problem in the large",
+    "trust": "high",
+    "version": 1
+   },
+   {
+    "id": "PALOMAR-2026-11-29-000083",
+    "published_at": "2026-11-29T14:54:45Z",
+    "repo": "yooeonwoo/wooley-beatty-lean",
+    "title": "A Counterexample to Wooley's L^1 Question for Beatty Sequences in Lean 4",
+    "trust": "high",
+    "version": 1
+   },
+   {
+    "id": "PALOMAR-2026-11-29-000085",
+    "published_at": "2026-11-29T15:22:13Z",
+    "repo": "yooeonwoo/chen-ma-equal-deg-path-lean",
+    "title": "The density of graphs with no equal-degree path of a fixed length",
+    "trust": "high",
+    "version": 1
+   },
+   {
+    "id": "PALOMAR-2026-11-29-000086",
+    "published_at": "2026-11-29T15:34:01Z",
+    "repo": "yooeonwoo/inscribed-rectangle-lean",
+    "title": "Vaughan's Inscribed Rectangle Theorem for Continuous Jordan Curves in Lean 4",
+    "trust": "high",
+    "version": 1
+   },
+   {
+    "id": "PALOMAR-2026-11-29-000088",
+    "published_at": "2026-11-29T15:49:01Z",
+    "repo": "yooeonwoo/microscopic-weighting-lean",
+    "title": "The Microscopic Weighting on a Metric Space (Roff–Willerton, Theorems 3.1(3) and 3.8) in Lean 4",
+    "trust": "high",
+    "version": 1
+   },
+   {
+    "id": "PALOMAR-2026-11-29-000090",
+    "published_at": "2026-11-29T16:10:27Z",
+    "repo": "yooeonwoo/stein-equidissection-lean",
+    "title": "Stein's Equidissection Conjecture (Krachun's Theorem) in Lean 4",
+    "trust": "high",
+    "version": 1
+   },
+   {
+    "id": "PALOMAR-2026-11-29-000092",
+    "published_at": "2026-11-29T16:27:24Z",
+    "repo": "yooeonwoo/ramsey-r3k-short-lean",
+    "title": "A short proof that R(3,k) = Θ(k²/log k) in Lean 4",
+    "trust": "high",
+    "version": 1
+   },
+   {
+    "id": "PALOMAR-2026-11-29-000099",
+    "published_at": "2026-11-29T17:37:10Z",
+    "repo": "yooeonwoo/gmr-nonabelian-lean",
+    "title": "A Counterexample to the Gyarmati–Matolcsi–Ruzsa Conjecture",
+    "trust": "high",
+    "version": 1
+   },
+   {
+    "id": "PALOMAR-2026-11-29-000102",
+    "published_at": "2026-11-29T18:00:38Z",
+    "repo": "yooeonwoo/markoff-mod-p-lean",
+    "title": "Chen's Theorem for Markoff Graphs mod p (Martin's Penner-Coordinate Proof) in Lean 4",
+    "trust": "high",
+    "version": 1
+   },
+   {
+    "id": "PALOMAR-2026-11-29-000105",
+    "published_at": "2026-11-29T18:26:34Z",
+    "repo": "yooeonwoo/perm-erdos-szekeres-lean",
+    "title": "An Erdős–Szekeres-Type Result on Permutation Patterns",
+    "trust": "high",
+    "version": 1
+   },
+   {
+    "id": "PALOMAR-2026-11-29-000107",
+    "published_at": "2026-11-29T18:43:29Z",
+    "repo": "yooeonwoo/green-open-problem-19-lean",
+    "title": "Popular Differences for Corners in F_2^n x F_2^n (Green's Open Problem 19, C = 4) in Lean 4",
+    "trust": "high",
+    "version": 1
+   },
+   {
+    "id": "PALOMAR-2026-11-29-000110",
+    "published_at": "2026-11-29T19:01:10Z",
+    "repo": "yooeonwoo/ward-griesmer-lean",
+    "title": "Ward's conjecture on Griesmer codes",
+    "trust": "high",
+    "version": 1
+   },
+   {
+    "id": "PALOMAR-2026-11-29-000115",
+    "published_at": "2026-11-29T19:54:10Z",
+    "repo": "yooeonwoo/gerstenhaber-commuting-matrices-lean",
+    "title": "Gerstenhaber's Theorem on the Algebra Generated by Two Commuting Matrices in Lean 4",
+    "trust": "high",
+    "version": 1
+   },
+   {
+    "id": "PALOMAR-2026-11-29-000121",
+    "published_at": "2026-11-29T20:30:19Z",
+    "repo": "yooeonwoo/one-two-three-conjecture-lean",
+    "title": "Keusch's 1-2-3 conjecture",
+    "trust": "high",
+    "version": 1
+   },
+   {
+    "id": "PALOMAR-2026-11-29-000134",
+    "published_at": "2026-11-29T22:26:34Z",
+    "repo": "yooeonwoo/vcdim-convex-lean",
+    "title": "Additive VC and VC_n Dimension of Convex Sets in R^2, R^3, and R^(n+2) in Lean 4",
+    "trust": "high",
+    "version": 1
+   },
+   {
+    "id": "PALOMAR-2026-11-29-000135",
+    "published_at": "2026-11-29T22:36:00Z",
+    "repo": "yooeonwoo/maxwell-conjecture-lean",
+    "title": "The Maxwell Conjecture is False (Arathoon–Ball–Kvalheim, Theorem 1, Lemma 2 and Proposition 1) in Lean 4",
+    "trust": "high",
+    "version": 1
+   },
+   {
+    "id": "PALOMAR-2026-11-29-000137",
+    "published_at": "2026-11-29T23:01:45Z",
+    "repo": "yooeonwoo/green-open-problem-2-lean",
+    "title": "Ruzsa, Choi, and Erdos Upper Bounds for Sum-Avoiding Subsets (Green's Open Problem 2) in Lean 4",
+    "trust": "high",
+    "version": 1
+   },
+   {
+    "id": "PALOMAR-2026-11-29-000139",
+    "published_at": "2026-11-29T23:11:17Z",
+    "repo": "yooeonwoo/claudes-cycles-even-lean",
+    "title": "Hamiltonian arc decompositions of the directed three-dimensional torus",
+    "trust": "high",
+    "version": 1
+   },
+   {
+    "id": "PALOMAR-2026-11-30-000001",
+    "published_at": "2026-11-30T00:01:35Z",
+    "repo": "yooeonwoo/agoh-giuga-equivalence-lean",
+    "title": "Agoh-Giuga Equivalence and Characterizations of Weak and Strong Giuga Numbers in Lean 4",
+    "trust": "high",
+    "version": 1
+   },
+   {
+    "id": "PALOMAR-2026-11-30-000002",
+    "published_at": "2026-11-30T00:12:10Z",
+    "repo": "yooeonwoo/casas-alvero-lean",
+    "title": "Casas–Alvero for prime powers and twice prime powers",
+    "trust": "high",
+    "version": 1
+   },
+   {
+    "id": "PALOMAR-2026-11-30-000005",
+    "published_at": "2026-11-30T00:25:33Z",
+    "repo": "yooeonwoo/vizing-conjecture-suen-tarr-lean",
+    "title": "Suen-Tarr (2012) and Clark-Suen (2000) Inequalities for Vizing's Conjecture in Lean 4",
+    "trust": "high",
+    "version": 1
+   },
+   {
+    "id": "PALOMAR-2026-11-30-000011",
+    "published_at": "2026-11-30T01:24:50Z",
+    "repo": "yooeonwoo/lp-rogers-shephard-lean",
+    "title": "The planar centrally symmetric Firey difference-body inequality",
+    "trust": "high",
+    "version": 1
+   }
+  ],
+  "rank": 5,
+  "rank_at": "2026-11-30T11:09:21+09:00",
+  "rank_total": 1785,
+  "recent_mine": 65,
+  "recent_n": 200,
+  "registry_total": 1785
+ },
+ "sources": {
+  "github": {
+   "at": "2026-11-30T11:09:21+09:00",
+   "ok": true
+  },
+  "gpumode": {
+   "at": "2026-11-30T11:09:21+09:00",
+   "ok": true
+  },
+  "orcid": {
+   "at": "2026-11-30T11:09:21+09:00",
+   "ok": true
+  },
+  "palomar": {
+   "at": "2026-11-30T11:09:21+09:00",
+   "ok": true
+  }
+ },
+ "updated": "2026-11-30T11:09:21+09:00"
+}

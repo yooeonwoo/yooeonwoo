@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="404" viewBox="0 0 1200 404" role="img"
+     aria-label="Open source and formal math by the numbers">
+  <title>Open source × formal math, by the numbers</title>
+  <style>
+    .sans{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,'Apple SD Gothic Neo','Malgun Gothic',sans-serif} .mono{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace}
+    @media (prefers-reduced-motion: reduce){*{animation:none!important}}
+    .pop{animation:pop .8s cubic-bezier(.2,.8,.2,1) both}
+    @keyframes pop{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+  </style>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#060a17"/><stop offset=".55" stop-color="#0c1230"/><stop offset="1" stop-color="#170d2b"/>
+    </linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" fill="none" stroke="#ffffff" stroke-opacity=".045"/>
+    </pattern>
+    <radialGradient id="glowA" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#2dd4bf" stop-opacity=".22"/><stop offset="1" stop-color="#2dd4bf" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#a855f7" stop-opacity=".22"/><stop offset="1" stop-color="#a855f7" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="frame"><rect width="1200" height="404" rx="24"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="404" fill="url(#bg)"/>
+    <rect width="1200" height="404" fill="url(#grid)"/>
+    <circle cx="144" cy="40" r="364" fill="url(#glowA)"/>
+    <circle cx="1080" cy="384" r="384" fill="url(#glowB)"/>
+  </g>
+  <rect x=".5" y=".5" width="1199" height="403" rx="24" fill="none" stroke="#ffffff" stroke-opacity=".09"/>
+  <defs>
+    <linearGradient id="numG" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#5eead4"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
+    <linearGradient id="acc" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5eead4"/><stop offset="1" stop-color="#f472b6"/></linearGradient>
+  </defs>
+  <text class="mono" x="40" y="58" font-size="13" letter-spacing="3" fill="#7dd3fc">OPEN SOURCE  ×  FORMAL MATH</text>
+  <text class="sans" x="40" y="98" font-size="31" font-weight="800" fill="#f8fafc">By the numbers</text>
+  <text class="mono" x="1160" y="58" font-size="12.5" fill="#94a3b8" text-anchor="end">updated 2026-11-30 11:09 KST</text>
+  <text class="mono" x="1160" y="84" font-size="12.5" fill="#64748b" text-anchor="end">pulled from public APIs, not typed by hand</text>
+    <g class="pop" style="animation-delay:0.10s">
+      <rect x="36" y="122" width="360" height="118" rx="16" fill="#0a1022" stroke="#334155" stroke-opacity=".75"/>
+      <rect x="36" y="140" width="4" height="82" rx="2" fill="url(#acc)"/>
+      <text class="sans" x="62" y="178" font-size="46" font-weight="800" letter-spacing="-1" fill="url(#numG)">10</text>
+      <text class="sans" x="62" y="206" font-size="16" font-weight="600" fill="#e2e8f0">PRs merged into DeepMind&#x27;s repo</text>
+      <text class="mono" x="62" y="226" font-size="11.5" fill="#64748b">formal-conjectures · +33 more in review</text>
+    </g>
+    <g class="pop" style="animation-delay:0.22s">
+      <rect x="420" y="122" width="360" height="118" rx="16" fill="#0a1022" stroke="#334155" stroke-opacity=".75"/>
+      <rect x="420" y="140" width="4" height="82" rx="2" fill="url(#acc)"/>
+      <text class="sans" x="446" y="178" font-size="46" font-weight="800" letter-spacing="-1" fill="url(#numG)">70</text>
+      <text class="sans" x="446" y="206" font-size="16" font-weight="600" fill="#e2e8f0">results on the Palomar registry</text>
+      <text class="mono" x="446" y="226" font-size="11.5" fill="#64748b">#5 all-time (1,785 results) · 65 of last 200</text>
+    </g>
+    <g class="pop" style="animation-delay:0.34s">
+      <rect x="804" y="122" width="360" height="118" rx="16" fill="#0a1022" stroke="#334155" stroke-opacity=".75"/>
+      <rect x="804" y="140" width="4" height="82" rx="2" fill="url(#acc)"/>
+      <text class="sans" x="830" y="178" font-size="46" font-weight="800" letter-spacing="-1" fill="url(#numG)">49</text>
+      <text class="sans" x="830" y="206" font-size="16" font-weight="600" fill="#e2e8f0">PRs merged · open-math-agents</text>
+      <text class="mono" x="830" y="226" font-size="11.5" fill="#64748b">lefttosolve2/open-math-agents · ★194</text>
+    </g>
+    <g class="pop" style="animation-delay:0.46s">
+      <rect x="36" y="262" width="360" height="118" rx="16" fill="#0a1022" stroke="#334155" stroke-opacity=".75"/>
+      <rect x="36" y="280" width="4" height="82" rx="2" fill="url(#acc)"/>
+      <text class="sans" x="62" y="318" font-size="46" font-weight="800" letter-spacing="-1" fill="url(#numG)">147</text>
+      <text class="sans" x="62" y="346" font-size="16" font-weight="600" fill="#e2e8f0">Lean 4 formalization repos</text>
+      <text class="mono" x="62" y="366" font-size="11.5" fill="#64748b">Lean 4 + Mathlib · public on GitHub</text>
+    </g>
+    <g class="pop" style="animation-delay:0.58s">
+      <rect x="420" y="262" width="360" height="118" rx="16" fill="#0a1022" stroke="#334155" stroke-opacity=".75"/>
+      <rect x="420" y="280" width="4" height="82" rx="2" fill="url(#acc)"/>
+      <text class="sans" x="446" y="318" font-size="46" font-weight="800" letter-spacing="-1" fill="url(#numG)">13</text>
+      <text class="sans" x="446" y="346" font-size="16" font-weight="600" fill="#e2e8f0">software DOIs (Zenodo)</text>
+      <text class="mono" x="446" y="366" font-size="11.5" fill="#64748b">ORCID 0009-0007-9145-8904</text>
+    </g>
+    <g class="pop" style="animation-delay:0.70s">
+      <rect x="804" y="262" width="360" height="118" rx="16" fill="#0a1022" stroke="#334155" stroke-opacity=".75"/>
+      <rect x="804" y="280" width="4" height="82" rx="2" fill="url(#acc)"/>
+      <text class="sans" x="830" y="318" font-size="46" font-weight="800" letter-spacing="-1" fill="url(#numG)">727</text>
+      <text class="sans" x="830" y="346" font-size="16" font-weight="600" fill="#e2e8f0">contributions in the last year</text>
+      <text class="mono" x="830" y="366" font-size="11.5" fill="#64748b">214 public repos · github.com/yooeonwoo</text>
+    </g>
+</svg>
