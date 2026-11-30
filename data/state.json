@@ -1,9 +1,12 @@
 {
  "github": {
-  "contributions_year": 4418,
-  "ext_merged": 59,
-  "ext_open": 50,
+  "contributions_year": 4475,
+  "ext_merged": 64,
+  "ext_open": 45,
   "fc_links": {
+   "8582": [
+    "PALOMAR-2026-11-28-000045"
+   ],
    "8612": [
     "PALOMAR-2026-11-28-000081"
    ],
@@ -22,6 +25,15 @@
    "8640": [
     "PALOMAR-2026-11-29-000024"
    ],
+   "8643": [
+    "PALOMAR-2026-11-29-000025"
+   ],
+   "8646": [
+    "PALOMAR-2026-11-29-000026"
+   ],
+   "8647": [
+    "PALOMAR-2026-11-29-000027"
+   ],
    "8653": [
     "PALOMAR-2026-11-29-000031"
    ],
@@ -33,9 +45,12 @@
    ],
    "8661": [
     "PALOMAR-2026-11-29-000048"
+   ],
+   "8669": [
+    "PALOMAR-2026-11-29-000069"
    ]
   },
-  "fc_merged": 10,
+  "fc_merged": 15,
   "fc_merged_list": [
    {
     "merged_at": "2026-11-29T18:23:48Z",
@@ -96,9 +111,39 @@
     "number": 8627,
     "title": "Link Palomar formal proof for Green82.green_82_lower_bound",
     "url": "https://github.com/google-deepmind/formal-conjectures/pull/8627"
+   },
+   {
+    "merged_at": "2026-11-30T16:58:00Z",
+    "number": 8643,
+    "title": "feat(UnionClosed): link formal proof for `union_closed.variants.yu`",
+    "url": "https://github.com/google-deepmind/formal-conjectures/pull/8643"
+   },
+   {
+    "merged_at": "2026-11-30T16:58:00Z",
+    "number": 8646,
+    "title": "feat(GreensOpenProblems/22): link formal proof for `green_22.variants.moreira_infinite`",
+    "url": "https://github.com/google-deepmind/formal-conjectures/pull/8646"
+   },
+   {
+    "merged_at": "2026-11-30T16:58:00Z",
+    "number": 8669,
+    "title": "chore(GreensOpenProblems/91): link Palomar formal proof for FKNSS friendly bisections",
+    "url": "https://github.com/google-deepmind/formal-conjectures/pull/8669"
+   },
+   {
+    "merged_at": "2026-11-30T17:04:17Z",
+    "number": 8647,
+    "title": "feat(ErdosProblems/723): link formal proof for `erdos_723.variants.bruck_ryser`",
+    "url": "https://github.com/google-deepmind/formal-conjectures/pull/8647"
+   },
+   {
+    "merged_at": "2026-11-30T17:23:45Z",
+    "number": 8582,
+    "title": "feat(Arxiv/2607.27197/MaxwellConjecture): link Palomar formal proof of three_equal_magnitudes",
+    "url": "https://github.com/google-deepmind/formal-conjectures/pull/8582"
    }
   ],
-  "fc_open": 37,
+  "fc_open": 32,
   "lean_repos": 147,
   "oma_merged": 49,
   "oma_open": 2,
@@ -106,13 +151,13 @@
   "public_repos": 221,
   "stars": {
    "google-deepmind/formal-conjectures": 1442,
-   "lefttosolve2/open-math-agents": 220
+   "lefttosolve2/open-math-agents": 230
   },
   "watched_prs": [
    {
     "number": 70509,
     "repo": "vllm-project/vllm",
-    "stars": 97887,
+    "stars": 97911,
     "state": "open",
     "title": "[Bugfix][Frontend] Return text/plain for audio response_format=text",
     "url": "https://github.com/vllm-project/vllm/pull/70509"
@@ -120,7 +165,7 @@
    {
     "number": 51411,
     "repo": "huggingface/transformers",
-    "stars": 169422,
+    "stars": 169434,
     "state": "closed",
     "title": "Fix recurrent state rollback on single-token linear-attention decode",
     "url": "https://github.com/huggingface/transformers/pull/51411"
@@ -128,7 +173,7 @@
    {
     "number": 54965,
     "repo": "BerriAI/litellm",
-    "stars": 64176,
+    "stars": 64186,
     "state": "open",
     "title": "fix(azure_ai): raise upstream error on SSE error event in stream",
     "url": "https://github.com/BerriAI/litellm/pull/54965"
@@ -136,7 +181,7 @@
    {
     "number": 46707,
     "repo": "leanprover-community/mathlib4",
-    "stars": 4719,
+    "stars": 4722,
     "state": "open",
     "title": "feat(Probability/Combinatorics/BinomialRandomGraph): number of edges is binomial",
     "url": "https://github.com/leanprover-community/mathlib4/pull/46707"
@@ -1032,25 +1077,25 @@
   "rank_total": 1785,
   "recent_mine": 65,
   "recent_n": 200,
-  "registry_total": 1814
+  "registry_total": 1815
  },
  "sources": {
   "github": {
-   "at": "2026-11-30T21:30:12+09:00",
+   "at": "2026-12-01T03:28:11+09:00",
    "ok": true
   },
   "gpumode": {
-   "at": "2026-11-30T21:30:12+09:00",
+   "at": "2026-12-01T03:28:11+09:00",
    "ok": true
   },
   "orcid": {
-   "at": "2026-11-30T21:30:12+09:00",
+   "at": "2026-12-01T03:28:11+09:00",
    "ok": true
   },
   "palomar": {
-   "at": "2026-11-30T21:30:12+09:00",
+   "at": "2026-12-01T03:28:11+09:00",
    "ok": true
   }
  },
- "updated": "2026-11-30T21:30:12+09:00"
+ "updated": "2026-12-01T03:28:11+09:00"
 }
