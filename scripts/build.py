@@ -636,7 +636,7 @@ def svg_numbers(st, updated):
     <g class="pop" style="animation-delay:{0.1 + i * 0.12:.2f}s">
       <rect x="{cx}" y="{cy}" width="{tw}" height="{th}" rx="16" fill="#0a1022" stroke="#334155" stroke-opacity=".75"/>
       <rect x="{cx}" y="{cy + 18}" width="4" height="{th - 36}" rx="2" fill="url(#acc)"/>
-      <text class="sans" x="{cx + 26}" y="{cy + 56}" font-size="46" font-weight="800" letter-spacing="-1" fill="url(#numG)">{esc(num)}</text>
+      <text class="sans" x="{cx + 26}" y="{cy + 56}" font-size="46" font-weight="800" letter-spacing="-1" fill="url(#numG)">{esc(f"{num:,}" if isinstance(num, int) else num)}</text>
       <text class="sans" x="{cx + 26}" y="{cy + 84}" font-size="16" font-weight="600" fill="#e2e8f0">{esc(label)}</text>
       <text class="mono" x="{cx + 26}" y="{cy + 104}" font-size="11.5" fill="#64748b">{esc(sub)}</text>
     </g>""")
