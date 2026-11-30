@@ -1,6 +1,6 @@
 {
  "github": {
-  "contributions_year": 727,
+  "contributions_year": 728,
   "ext_merged": 59,
   "ext_open": 42,
   "fc_links": {
@@ -102,8 +102,8 @@
   "lean_repos": 147,
   "oma_merged": 49,
   "oma_open": 2,
-  "own_repos": 173,
-  "public_repos": 214,
+  "own_repos": 174,
+  "public_repos": 215,
   "stars": {
    "google-deepmind/formal-conjectures": 1435,
    "lefttosolve2/open-math-agents": 194
@@ -112,7 +112,7 @@
    {
     "number": 70509,
     "repo": "vllm-project/vllm",
-    "stars": 97843,
+    "stars": 97844,
     "state": "open",
     "title": "[Bugfix][Frontend] Return text/plain for audio response_format=text",
     "url": "https://github.com/vllm-project/vllm/pull/70509"
@@ -956,21 +956,21 @@
  },
  "sources": {
   "github": {
-   "at": "2026-11-30T11:09:21+09:00",
+   "at": "2026-11-30T11:13:43+09:00",
    "ok": true
   },
   "gpumode": {
-   "at": "2026-11-30T11:09:21+09:00",
+   "at": "2026-11-30T11:13:43+09:00",
    "ok": true
   },
   "orcid": {
-   "at": "2026-11-30T11:09:21+09:00",
+   "at": "2026-11-30T11:13:43+09:00",
    "ok": true
   },
   "palomar": {
-   "at": "2026-11-30T11:09:21+09:00",
+   "at": "2026-11-30T11:13:43+09:00",
    "ok": true
   }
  },
- "updated": "2026-11-30T11:09:21+09:00"
+ "updated": "2026-11-30T11:13:43+09:00"
 }
