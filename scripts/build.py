@@ -674,7 +674,7 @@ def block_badges(st):
         (best["url"], "GPU MODE leaderboards", shield("GPU MODE", gpm, "f59e0b", logo="nvidia")),
         (f"https://github.com/{FC}/pulls?q=is%3Apr+author%3A{USER}+is%3Amerged", "formal-conjectures merged PRs",
          shield("DeepMind formal-conjectures", f"{g['fc_merged']} PRs merged", "4f7cff")),
-        ("https://palomar-registry.org/", "Palomar registry", shield("Palomar registry", pal_msg, "8b5cf6")),
+        (f"https://palomar-registry.org/?q={USER}", "Palomar registry", shield("Palomar registry", pal_msg, "8b5cf6")),
         (f"https://orcid.org/{ORCID}", "ORCID", shield("ORCID", ORCID, "a6ce39", logo="orcid")),
     ]
     return "\n".join(f'<a href="{u}"><img alt="{esc(a)}" src="{s}"></a>' for u, a, s in items)

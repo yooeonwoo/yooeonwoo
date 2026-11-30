@@ -5,7 +5,7 @@
 <!-- live:badges -->
 <a href="https://www.gpumode.com/leaderboard/541"><img alt="GPU MODE leaderboards" src="https://img.shields.io/badge/GPU%20MODE-%231%20prefixsum%20%C2%B7%20%232%20histogram%20%C2%B7%20%233%20grayscale-f59e0b?style=for-the-badge&labelColor=0b1020&logo=nvidia&logoColor=white"></a>
 <a href="https://github.com/google-deepmind/formal-conjectures/pulls?q=is%3Apr+author%3Ayooeonwoo+is%3Amerged"><img alt="formal-conjectures merged PRs" src="https://img.shields.io/badge/DeepMind%20formal--conjectures-10%20PRs%20merged-4f7cff?style=for-the-badge&labelColor=0b1020"></a>
-<a href="https://palomar-registry.org/"><img alt="Palomar registry" src="https://img.shields.io/badge/Palomar%20registry-70%20results%20%C2%B7%20%235%20all--time-8b5cf6?style=for-the-badge&labelColor=0b1020"></a>
+<a href="https://palomar-registry.org/?q=yooeonwoo"><img alt="Palomar registry" src="https://img.shields.io/badge/Palomar%20registry-70%20results%20%C2%B7%20%235%20all--time-8b5cf6?style=for-the-badge&labelColor=0b1020"></a>
 <a href="https://orcid.org/0009-0007-9145-8904"><img alt="ORCID" src="https://img.shields.io/badge/ORCID-0009--0007--9145--8904-a6ce39?style=for-the-badge&labelColor=0b1020&logo=orcid&logoColor=white"></a>
 <!-- /live:badges -->
 <a href="https://www.upwork.com/freelancers/~01b3d85ce9a9d63d0c"><img alt="Hire me on Upwork" src="https://img.shields.io/badge/Hire%20me-Upwork-14a800?style=for-the-badge&logo=upwork&logoColor=white&labelColor=0b1020"></a>
@@ -46,7 +46,7 @@ Code, 28 correctness tests and write-ups in English and Korean: **[yooeonwoo/gpu
 
 <img src="assets/numbers.svg" width="100%" alt="By the numbers: merged PRs, Palomar results, Lean 4 repositories, DOIs and yearly contributions">
 
-Machine-checked Lean 4 formalizations of **published** theorems and counterexamples. Each one builds at a pinned commit and is registered on [Palomar](https://palomar-registry.org/), and several are linked from Google DeepMind's [formal-conjectures](https://github.com/google-deepmind/formal-conjectures). A few favourites:
+Machine-checked Lean 4 formalizations of **published** theorems and counterexamples. Each one builds at a pinned commit and is registered on [Palomar](https://palomar-registry.org/?q=yooeonwoo), and several are linked from Google DeepMind's [formal-conjectures](https://github.com/google-deepmind/formal-conjectures). A few favourites:
 
 | Result | Original work | Lean 4 | Registry | |
 |---|---|---|---|---|
@@ -118,7 +118,7 @@ Machine-checked Lean 4 formalizations of **published** theorems and counterexamp
 
 ## 📫 Find me
 
-[ORCID 0009-0007-9145-8904](https://orcid.org/0009-0007-9145-8904) · [Palomar registry](https://palomar-registry.org/) · [GPU MODE](https://www.gpumode.com/leaderboard/541) (handle `wjdrka`) · [Upwork](https://www.upwork.com/freelancers/~01b3d85ce9a9d63d0c)
+[ORCID 0009-0007-9145-8904](https://orcid.org/0009-0007-9145-8904) · [Palomar registry](https://palomar-registry.org/?q=yooeonwoo) · [GPU MODE](https://www.gpumode.com/leaderboard/541) (handle `wjdrka`) · [Upwork](https://www.upwork.com/freelancers/~01b3d85ce9a9d63d0c)
 
 <div align="center">
 <br>
