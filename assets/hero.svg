@@ -69,7 +69,7 @@
     <clipPath id="type2"><rect x="110" y="311" height="28" width="0">
       <animate attributeName="width" dur="18.0s" repeatCount="indefinite" keyTimes="0.0000;0.5000;0.5833;0.7306;0.7333;1.0000" values="0.0;0.0;468.0;468.0;0.0;0.0"/></rect></clipPath>
     <text class="mono" x="112" y="331" font-size="15" textLength="468.0" lengthAdjust="spacingAndGlyphs"
-          clip-path="url(#type2)" fill="#e2e8f0">palomar search yooeonwoo<tspan fill="#64748b">  → </tspan><tspan fill="#5eead4" font-weight="700">70 results · #5 all-time</tspan></text>
+          clip-path="url(#type2)" fill="#e2e8f0">palomar search yooeonwoo<tspan fill="#64748b">  → </tspan><tspan fill="#5eead4" font-weight="700">80 results · #5 all-time</tspan></text>
     <clipPath id="type3"><rect x="110" y="311" height="28" width="0">
       <animate attributeName="width" dur="18.0s" repeatCount="indefinite" keyTimes="0.0000;0.7500;0.8333;0.9806;0.9833;1.0000" values="0.0;0.0;378.0;378.0;0.0;0.0"/></rect></clipPath>
     <text class="mono" x="112" y="331" font-size="15" textLength="378.0" lengthAdjust="spacingAndGlyphs"

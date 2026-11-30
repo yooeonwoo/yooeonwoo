@@ -2,7 +2,7 @@
 
 Every row is a Lean 4 + Mathlib formalization of a **published** theorem (or counterexample), machine-checked at a pinned commit and registered on the [Palomar registry](https://palomar-registry.org/). These are formalizations of results proved by the cited authors, not new mathematics.
 
-**70 registered results** · **#5 all-time** on Palomar by number of results (of 1,785) · **13 software DOIs** on [ORCID 0009-0007-9145-8904](https://orcid.org/0009-0007-9145-8904) · generated from the Palomar, ORCID and Zenodo APIs · updated 2026-11-30 11:25 KST
+**80 registered results** · **#5 all-time** on Palomar by number of results (of 1,785) · **13 software DOIs** on [ORCID 0009-0007-9145-8904](https://orcid.org/0009-0007-9145-8904) · generated from the Palomar, ORCID and Zenodo APIs · updated 2026-11-30 15:44 KST
 
 | # | Result | Lean 4 repo | Registry | Registered | DOI | DeepMind |
 |---:|---|---|---|---|---|---|
@@ -76,6 +76,16 @@ Every row is a Lean 4 + Mathlib formalization of a **published** theorem (or cou
 | 68 | Casas–Alvero for prime powers and twice prime powers | [casas-alvero-lean](https://github.com/yooeonwoo/casas-alvero-lean) | [2026-11-30-000002](https://palomar-registry.org/entry?id=PALOMAR-2026-11-30-000002&version=1) | 2026-11-30 |  |  |
 | 69 | Suen-Tarr (2012) and Clark-Suen (2000) Inequalities for Vizing's Conjecture in Lean 4 | [vizing-conjecture-suen-tarr-lean](https://github.com/yooeonwoo/vizing-conjecture-suen-tarr-lean) | [2026-11-30-000005](https://palomar-registry.org/entry?id=PALOMAR-2026-11-30-000005&version=1) | 2026-11-30 |  |  |
 | 70 | The planar centrally symmetric Firey difference-body inequality | [lp-rogers-shephard-lean](https://github.com/yooeonwoo/lp-rogers-shephard-lean) | [2026-11-30-000011](https://palomar-registry.org/entry?id=PALOMAR-2026-11-30-000011&version=1) | 2026-11-30 |  |  |
+| 71 | TxGraffiti conjectures on graph invariants | [txgraffiti-conjectures-lean](https://github.com/yooeonwoo/txgraffiti-conjectures-lean) | [2026-11-30-000021](https://palomar-registry.org/entry?id=PALOMAR-2026-11-30-000021&version=1) | 2026-11-30 |  |  |
+| 72 | Tischler's Theorems for Smale's Mean Value Problem (Real and Equal-Norm Roots) in Lean 4 | [mean-value-tischler-lean](https://github.com/yooeonwoo/mean-value-tischler-lean) | [2026-11-30-000024](https://palomar-registry.org/entry?id=PALOMAR-2026-11-30-000024&version=1) | 2026-11-30 |  |  |
+| 73 | Kaplansky's u-invariant cannot equal 3, 5, or 7 | [kaplansky-u-invariant-357-lean](https://github.com/yooeonwoo/kaplansky-u-invariant-357-lean) | [2026-11-30-000026](https://palomar-registry.org/entry?id=PALOMAR-2026-11-30-000026&version=1) | 2026-11-30 |  |  |
+| 74 | Gerstenhaber's theorem on two commuting matrices | [gerstenhaber-theorem-lean](https://github.com/yooeonwoo/gerstenhaber-theorem-lean) | [2026-11-30-000028](https://palomar-registry.org/entry?id=PALOMAR-2026-11-30-000028&version=1) | 2026-11-30 |  |  |
+| 75 | Butson-Type Hadamard Matrices: Prime Divisibility and Universal-Existence Disproof in Lean 4 | [butson-hadamard-lean](https://github.com/yooeonwoo/butson-hadamard-lean) | [2026-11-30-000032](https://palomar-registry.org/entry?id=PALOMAR-2026-11-30-000032&version=1) | 2026-11-30 |  |  |
+| 76 | The suffix–prefix avoidance bound | [suffix-prefix-avoidance-lean](https://github.com/yooeonwoo/suffix-prefix-avoidance-lean) | [2026-11-30-000034](https://palomar-registry.org/entry?id=PALOMAR-2026-11-30-000034&version=1) | 2026-11-30 |  |  |
+| 77 | Nilpotency and Solvability of Finite Groups from Cyclic Subgroup Counts (Das-Dey-Sharma 2026) in Lean 4 | [arxiv-2604-08040-cyclic-subgroups-lean](https://github.com/yooeonwoo/arxiv-2604-08040-cyclic-subgroups-lean) | [2026-11-30-000036](https://palomar-registry.org/entry?id=PALOMAR-2026-11-30-000036&version=1) | 2026-11-30 |  |  |
+| 78 | Erdős Problem 504 on the minimax angle | [erdos-504-sendov-lean](https://github.com/yooeonwoo/erdos-504-sendov-lean) | [2026-11-30-000038](https://palomar-registry.org/entry?id=PALOMAR-2026-11-30-000038&version=1) | 2026-11-30 |  |  |
+| 79 | Inverse Galois Problem for Finite Abelian and Cyclic Groups over Q in Lean 4 | [inverse-galois-abelian-lean](https://github.com/yooeonwoo/inverse-galois-abelian-lean) | [2026-11-30-000039](https://palomar-registry.org/entry?id=PALOMAR-2026-11-30-000039&version=1) | 2026-11-30 |  |  |
+| 80 | Degree sequences in triangle-free graphs | [degree-sequences-triangle-free-lean](https://github.com/yooeonwoo/degree-sequences-triangle-free-lean) | [2026-11-30-000041](https://palomar-registry.org/entry?id=PALOMAR-2026-11-30-000041&version=1) | 2026-11-30 |  |  |
 
 ## Linked from `google-deepmind/formal-conjectures`
 

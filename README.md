@@ -5,7 +5,7 @@
 <!-- live:badges -->
 <a href="https://www.gpumode.com/leaderboard/541"><img alt="GPU MODE leaderboards" src="https://img.shields.io/badge/GPU%20MODE-%231%20prefixsum%20%C2%B7%20%232%20histogram%20%C2%B7%20%233%20grayscale-f59e0b?style=for-the-badge&labelColor=0b1020&logo=nvidia&logoColor=white"></a>
 <a href="https://github.com/google-deepmind/formal-conjectures/pulls?q=is%3Apr+author%3Ayooeonwoo+is%3Amerged"><img alt="formal-conjectures merged PRs" src="https://img.shields.io/badge/DeepMind%20formal--conjectures-10%20PRs%20merged-4f7cff?style=for-the-badge&labelColor=0b1020"></a>
-<a href="https://palomar-registry.org/?q=yooeonwoo"><img alt="Palomar registry" src="https://img.shields.io/badge/Palomar%20registry-70%20results%20%C2%B7%20%235%20all--time-8b5cf6?style=for-the-badge&labelColor=0b1020"></a>
+<a href="https://palomar-registry.org/?q=yooeonwoo"><img alt="Palomar registry" src="https://img.shields.io/badge/Palomar%20registry-80%20results%20%C2%B7%20%235%20all--time-8b5cf6?style=for-the-badge&labelColor=0b1020"></a>
 <a href="https://orcid.org/0009-0007-9145-8904"><img alt="ORCID" src="https://img.shields.io/badge/ORCID-0009--0007--9145--8904-a6ce39?style=for-the-badge&labelColor=0b1020&logo=orcid&logoColor=white"></a>
 <!-- /live:badges -->
 <a href="https://www.upwork.com/freelancers/~01b3d85ce9a9d63d0c"><img alt="Hire me on Upwork" src="https://img.shields.io/badge/Hire%20me-Upwork-14a800?style=for-the-badge&logo=upwork&logoColor=white&labelColor=0b1020"></a>
@@ -59,18 +59,18 @@ Machine-checked Lean 4 formalizations of **published** theorems and counterexamp
 | R(3,k) = Θ(k²/log k), a short proof | Harris–Hefty–Horn–King–Pfender 2026 | [ramsey-r3k-short-lean](https://github.com/yooeonwoo/ramsey-r3k-short-lean) | [2026-11-29-000092](https://palomar-registry.org/entry?id=PALOMAR-2026-11-29-000092&version=1) | |
 | Claude's Cycles: Hamiltonian decompositions of the 3-D directed torus | Knuth | [claudes-cycles-even-lean](https://github.com/yooeonwoo/claudes-cycles-even-lean) | [2026-11-29-000139](https://palomar-registry.org/entry?id=PALOMAR-2026-11-29-000139&version=1) | |
 
-📚 **[The full catalog: all <!-- live:palomar-count -->70<!-- /live:palomar-count --> registered results →](CATALOG.md)**
+📚 **[The full catalog: all <!-- live:palomar-count -->80<!-- /live:palomar-count --> registered results →](CATALOG.md)**
 
 ## 🤝 Open source
 
 <!-- live:oss -->
 | Repository | Contribution | Status |
 |---|---|---|
-| [**google-deepmind/formal-conjectures**](https://github.com/google-deepmind/formal-conjectures) ★1.4k | Attach machine-checked Lean 4 proofs (via Palomar) to formalized conjecture statements | ✅ [**10 merged**](https://github.com/google-deepmind/formal-conjectures/pulls?q=is%3Apr+author%3Ayooeonwoo+is%3Amerged) · 🟡 [33 in review](https://github.com/google-deepmind/formal-conjectures/pulls?q=is%3Apr+author%3Ayooeonwoo+is%3Aopen) |
-| [**lefttosolve2/open-math-agents**](https://github.com/lefttosolve2/open-math-agents) ★194 | Proofs and shorter proofs for the open-problem registry | ✅ [**49 merged**](https://github.com/lefttosolve2/open-math-agents/pulls?q=is%3Apr+author%3Ayooeonwoo+is%3Amerged) · 🟡 [2 in review](https://github.com/lefttosolve2/open-math-agents/pulls?q=is%3Apr+author%3Ayooeonwoo+is%3Aopen) |
-| [**vllm-project/vllm**](https://github.com/vllm-project/vllm) ★97.8k | [#70509](https://github.com/vllm-project/vllm/pull/70509) [Bugfix][Frontend] Return text/plain for audio response_format=text | 🟡 in review |
+| [**google-deepmind/formal-conjectures**](https://github.com/google-deepmind/formal-conjectures) ★1.4k | Attach machine-checked Lean 4 proofs (via Palomar) to formalized conjecture statements | ✅ [**10 merged**](https://github.com/google-deepmind/formal-conjectures/pulls?q=is%3Apr+author%3Ayooeonwoo+is%3Amerged) · 🟡 [37 in review](https://github.com/google-deepmind/formal-conjectures/pulls?q=is%3Apr+author%3Ayooeonwoo+is%3Aopen) |
+| [**lefttosolve2/open-math-agents**](https://github.com/lefttosolve2/open-math-agents) ★200 | Proofs and shorter proofs for the open-problem registry | ✅ [**49 merged**](https://github.com/lefttosolve2/open-math-agents/pulls?q=is%3Apr+author%3Ayooeonwoo+is%3Amerged) · 🟡 [2 in review](https://github.com/lefttosolve2/open-math-agents/pulls?q=is%3Apr+author%3Ayooeonwoo+is%3Aopen) |
+| [**vllm-project/vllm**](https://github.com/vllm-project/vllm) ★97.9k | [#70509](https://github.com/vllm-project/vllm/pull/70509) [Bugfix][Frontend] Return text/plain for audio response_format=text | 🟡 in review |
 | [**huggingface/transformers**](https://github.com/huggingface/transformers) ★169k | [#51411](https://github.com/huggingface/transformers/pull/51411) Fix recurrent state rollback on single-token linear-attention decode | 🟡 in review |
-| [**BerriAI/litellm**](https://github.com/BerriAI/litellm) ★64.1k | [#54965](https://github.com/BerriAI/litellm/pull/54965) fix(azure_ai): raise upstream error on SSE error event in stream | 🟡 in review |
+| [**BerriAI/litellm**](https://github.com/BerriAI/litellm) ★64.2k | [#54965](https://github.com/BerriAI/litellm/pull/54965) fix(azure_ai): raise upstream error on SSE error event in stream | 🟡 in review |
 | [**leanprover-community/mathlib4**](https://github.com/leanprover-community/mathlib4) ★4.7k | [#46707](https://github.com/leanprover-community/mathlib4/pull/46707) feat(Probability/Combinatorics/BinomialRandomGraph): number of edges is binomial | 🟡 in review |
 <!-- /live:oss -->
 
@@ -130,7 +130,7 @@ Machine-checked Lean 4 formalizations of **published** theorems and counterexamp
 </picture>
 
 <!-- live:updated -->
-<sub>Live numbers 2026-11-30 11:25 KST · refreshed every 6 h by <a href=".github/workflows/refresh.yml">a GitHub Action</a> from the GPU MODE, GitHub, Palomar and ORCID public APIs.</sub>
+<sub>Live numbers 2026-11-30 15:44 KST · refreshed every 6 h by <a href=".github/workflows/refresh.yml">a GitHub Action</a> from the GPU MODE, GitHub, Palomar and ORCID public APIs.</sub>
 <!-- /live:updated -->
 
 </div>

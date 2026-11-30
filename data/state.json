@@ -1,8 +1,8 @@
 {
  "github": {
-  "contributions_year": 4295,
+  "contributions_year": 4340,
   "ext_merged": 59,
-  "ext_open": 42,
+  "ext_open": 47,
   "fc_links": {
    "8612": [
     "PALOMAR-2026-11-28-000081"
@@ -98,21 +98,21 @@
     "url": "https://github.com/google-deepmind/formal-conjectures/pull/8627"
    }
   ],
-  "fc_open": 33,
+  "fc_open": 37,
   "lean_repos": 147,
   "oma_merged": 49,
   "oma_open": 2,
   "own_repos": 174,
-  "public_repos": 215,
+  "public_repos": 216,
   "stars": {
-   "google-deepmind/formal-conjectures": 1436,
-   "lefttosolve2/open-math-agents": 194
+   "google-deepmind/formal-conjectures": 1440,
+   "lefttosolve2/open-math-agents": 200
   },
   "watched_prs": [
    {
     "number": 70509,
     "repo": "vllm-project/vllm",
-    "stars": 97845,
+    "stars": 97874,
     "state": "open",
     "title": "[Bugfix][Frontend] Return text/plain for audio response_format=text",
     "url": "https://github.com/vllm-project/vllm/pull/70509"
@@ -120,7 +120,7 @@
    {
     "number": 51411,
     "repo": "huggingface/transformers",
-    "stars": 169390,
+    "stars": 169405,
     "state": "open",
     "title": "Fix recurrent state rollback on single-token linear-attention decode",
     "url": "https://github.com/huggingface/transformers/pull/51411"
@@ -128,7 +128,7 @@
    {
     "number": 54965,
     "repo": "BerriAI/litellm",
-    "stars": 64135,
+    "stars": 64156,
     "state": "open",
     "title": "fix(azure_ai): raise upstream error on SSE error event in stream",
     "url": "https://github.com/BerriAI/litellm/pull/54965"
@@ -136,7 +136,7 @@
    {
     "number": 46707,
     "repo": "leanprover-community/mathlib4",
-    "stars": 4715,
+    "stars": 4718,
     "state": "open",
     "title": "feat(Probability/Combinatorics/BinomialRandomGraph): number of edges is binomial",
     "url": "https://github.com/leanprover-community/mathlib4/pull/46707"
@@ -384,7 +384,7 @@
   ]
  },
  "palomar": {
-  "count": 70,
+  "count": 80,
   "entries": [
    {
     "id": "PALOMAR-2026-11-28-000038",
@@ -945,6 +945,86 @@
     "title": "The planar centrally symmetric Firey difference-body inequality",
     "trust": "high",
     "version": 1
+   },
+   {
+    "id": "PALOMAR-2026-11-30-000021",
+    "published_at": "2026-11-30T03:05:20Z",
+    "repo": "yooeonwoo/txgraffiti-conjectures-lean",
+    "title": "TxGraffiti conjectures on graph invariants",
+    "trust": "high",
+    "version": 1
+   },
+   {
+    "id": "PALOMAR-2026-11-30-000024",
+    "published_at": "2026-11-30T03:51:07Z",
+    "repo": "yooeonwoo/mean-value-tischler-lean",
+    "title": "Tischler's Theorems for Smale's Mean Value Problem (Real and Equal-Norm Roots) in Lean 4",
+    "trust": "high",
+    "version": 1
+   },
+   {
+    "id": "PALOMAR-2026-11-30-000026",
+    "published_at": "2026-11-30T03:59:58Z",
+    "repo": "yooeonwoo/kaplansky-u-invariant-357-lean",
+    "title": "Kaplansky's u-invariant cannot equal 3, 5, or 7",
+    "trust": "high",
+    "version": 1
+   },
+   {
+    "id": "PALOMAR-2026-11-30-000028",
+    "published_at": "2026-11-30T04:14:47Z",
+    "repo": "yooeonwoo/gerstenhaber-theorem-lean",
+    "title": "Gerstenhaber's theorem on two commuting matrices",
+    "trust": "high",
+    "version": 1
+   },
+   {
+    "id": "PALOMAR-2026-11-30-000032",
+    "published_at": "2026-11-30T04:46:26Z",
+    "repo": "yooeonwoo/butson-hadamard-lean",
+    "title": "Butson-Type Hadamard Matrices: Prime Divisibility and Universal-Existence Disproof in Lean 4",
+    "trust": "high",
+    "version": 1
+   },
+   {
+    "id": "PALOMAR-2026-11-30-000034",
+    "published_at": "2026-11-30T04:56:07Z",
+    "repo": "yooeonwoo/suffix-prefix-avoidance-lean",
+    "title": "The suffix–prefix avoidance bound",
+    "trust": "high",
+    "version": 1
+   },
+   {
+    "id": "PALOMAR-2026-11-30-000036",
+    "published_at": "2026-11-30T05:04:47Z",
+    "repo": "yooeonwoo/arxiv-2604-08040-cyclic-subgroups-lean",
+    "title": "Nilpotency and Solvability of Finite Groups from Cyclic Subgroup Counts (Das-Dey-Sharma 2026) in Lean 4",
+    "trust": "high",
+    "version": 1
+   },
+   {
+    "id": "PALOMAR-2026-11-30-000038",
+    "published_at": "2026-11-30T05:15:02Z",
+    "repo": "yooeonwoo/erdos-504-sendov-lean",
+    "title": "Erdős Problem 504 on the minimax angle",
+    "trust": "high",
+    "version": 1
+   },
+   {
+    "id": "PALOMAR-2026-11-30-000039",
+    "published_at": "2026-11-30T05:23:38Z",
+    "repo": "yooeonwoo/inverse-galois-abelian-lean",
+    "title": "Inverse Galois Problem for Finite Abelian and Cyclic Groups over Q in Lean 4",
+    "trust": "high",
+    "version": 1
+   },
+   {
+    "id": "PALOMAR-2026-11-30-000041",
+    "published_at": "2026-11-30T05:48:32Z",
+    "repo": "yooeonwoo/degree-sequences-triangle-free-lean",
+    "title": "Degree sequences in triangle-free graphs",
+    "trust": "high",
+    "version": 1
    }
   ],
   "rank": 5,
@@ -952,25 +1032,25 @@
   "rank_total": 1785,
   "recent_mine": 65,
   "recent_n": 200,
-  "registry_total": 1785
+  "registry_total": 1812
  },
  "sources": {
   "github": {
-   "at": "2026-11-30T11:25:11+09:00",
+   "at": "2026-11-30T15:44:47+09:00",
    "ok": true
   },
   "gpumode": {
-   "at": "2026-11-30T11:25:11+09:00",
+   "at": "2026-11-30T15:44:47+09:00",
    "ok": true
   },
   "orcid": {
-   "at": "2026-11-30T11:25:11+09:00",
+   "at": "2026-11-30T15:44:47+09:00",
    "ok": true
   },
   "palomar": {
-   "at": "2026-11-30T11:25:11+09:00",
+   "at": "2026-11-30T15:44:47+09:00",
    "ok": true
   }
  },
- "updated": "2026-11-30T11:25:11+09:00"
+ "updated": "2026-11-30T15:44:47+09:00"
 }
