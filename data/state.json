@@ -1,6 +1,6 @@
 {
  "github": {
-  "contributions_year": 728,
+  "contributions_year": 4293,
   "ext_merged": 59,
   "ext_open": 42,
   "fc_links": {
@@ -120,7 +120,7 @@
    {
     "number": 51411,
     "repo": "huggingface/transformers",
-    "stars": 169389,
+    "stars": 169390,
     "state": "open",
     "title": "Fix recurrent state rollback on single-token linear-attention decode",
     "url": "https://github.com/huggingface/transformers/pull/51411"
@@ -956,21 +956,21 @@
  },
  "sources": {
   "github": {
-   "at": "2026-11-30T11:13:43+09:00",
+   "at": "2026-11-30T11:19:31+09:00",
    "ok": true
   },
   "gpumode": {
-   "at": "2026-11-30T11:13:43+09:00",
+   "at": "2026-11-30T11:19:31+09:00",
    "ok": true
   },
   "orcid": {
-   "at": "2026-11-30T11:13:43+09:00",
+   "at": "2026-11-30T11:19:31+09:00",
    "ok": true
   },
   "palomar": {
-   "at": "2026-11-30T11:13:43+09:00",
+   "at": "2026-11-30T11:19:31+09:00",
    "ok": true
   }
  },
- "updated": "2026-11-30T11:13:43+09:00"
+ "updated": "2026-11-30T11:19:31+09:00"
 }
