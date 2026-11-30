@@ -1,6 +1,6 @@
 {
  "github": {
-  "contributions_year": 4294,
+  "contributions_year": 4295,
   "ext_merged": 59,
   "ext_open": 42,
   "fc_links": {
@@ -105,7 +105,7 @@
   "own_repos": 174,
   "public_repos": 215,
   "stars": {
-   "google-deepmind/formal-conjectures": 1435,
+   "google-deepmind/formal-conjectures": 1436,
    "lefttosolve2/open-math-agents": 194
   },
   "watched_prs": [
@@ -956,21 +956,21 @@
  },
  "sources": {
   "github": {
-   "at": "2026-11-30T11:23:23+09:00",
+   "at": "2026-11-30T11:25:11+09:00",
    "ok": true
   },
   "gpumode": {
-   "at": "2026-11-30T11:23:23+09:00",
+   "at": "2026-11-30T11:25:11+09:00",
    "ok": true
   },
   "orcid": {
-   "at": "2026-11-30T11:23:23+09:00",
+   "at": "2026-11-30T11:25:11+09:00",
    "ok": true
   },
   "palomar": {
-   "at": "2026-11-30T11:23:23+09:00",
+   "at": "2026-11-30T11:25:11+09:00",
    "ok": true
   }
  },
- "updated": "2026-11-30T11:23:23+09:00"
+ "updated": "2026-11-30T11:25:11+09:00"
 }
