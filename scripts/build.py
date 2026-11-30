@@ -625,7 +625,7 @@ def svg_numbers(st, updated):
         (g["oma_merged"], "PRs merged · open-math-agents", f"{OMA} · ★{kfmt(g['stars'].get(OMA))}"),
         (g["lean_repos"], "Lean 4 formalization repos", "Lean 4 + Mathlib · public on GitHub"),
         (o["dois"], "software DOIs (Zenodo)", f"ORCID {ORCID}"),
-        (g["contributions_year"], "contributions in the last year", f"{g['public_repos']} public repos · github.com/{USER}"),
+        (g["contributions_year"], "contributions in the last year", f"public + private work · {g['public_repos']} public repos"),
     ]
     tw, th, gx, gy, x0, y0 = 360, 118, 24, 22, 36, 122
     cells = []
