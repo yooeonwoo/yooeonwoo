@@ -2,7 +2,7 @@
 
 Every row is a Lean 4 + Mathlib formalization of a **published** theorem (or counterexample), machine-checked at a pinned commit and registered on the [Palomar registry](https://palomar-registry.org/). These are formalizations of results proved by the cited authors, not new mathematics.
 
-**80 registered results** · **#5 all-time** on Palomar by number of results (of 1,815) · **13 software DOIs** on [ORCID 0009-0007-9145-8904](https://orcid.org/0009-0007-9145-8904) · generated from the Palomar, ORCID and Zenodo APIs · updated 2026-12-01 09:59 KST
+**80 registered results** · **#5 all-time** on Palomar by number of results (of 1,815) · **13 software DOIs** on [ORCID 0009-0007-9145-8904](https://orcid.org/0009-0007-9145-8904) · generated from the Palomar, ORCID and Zenodo APIs · updated 2026-12-01 15:45 KST
 
 | # | Result | Lean 4 repo | Registry | Registered | DOI | DeepMind |
 |---:|---|---|---|---|---|---|
