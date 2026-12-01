@@ -3,8 +3,8 @@
 <a href="https://github.com/yooeonwoo"><img src="assets/hero.svg" width="100%" alt="Eonwoo Yoo: fast kernels, verified proofs"></a>
 
 <!-- live:badges -->
-<a href="https://www.gpumode.com/leaderboard/541"><img alt="GPU MODE leaderboards" src="https://img.shields.io/badge/GPU%20MODE-%231%20prefixsum%20%C2%B7%20%232%20histogram%20%C2%B7%20%233%20grayscale-f59e0b?style=for-the-badge&labelColor=0b1020&logo=nvidia&logoColor=white"></a>
-<a href="https://github.com/google-deepmind/formal-conjectures/pulls?q=is%3Apr+author%3Ayooeonwoo+is%3Amerged"><img alt="formal-conjectures merged PRs" src="https://img.shields.io/badge/DeepMind%20formal--conjectures-15%20PRs%20merged-4f7cff?style=for-the-badge&labelColor=0b1020"></a>
+<a href="https://www.gpumode.com/leaderboard/541"><img alt="GPU MODE leaderboards" src="https://img.shields.io/badge/GPU%20MODE-%231%20prefixsum%20%C2%B7%20%232%20histogram%20%C2%B7%20%234%20grayscale-f59e0b?style=for-the-badge&labelColor=0b1020&logo=nvidia&logoColor=white"></a>
+<a href="https://github.com/google-deepmind/formal-conjectures/pulls?q=is%3Apr+author%3Ayooeonwoo+is%3Amerged"><img alt="formal-conjectures merged PRs" src="https://img.shields.io/badge/DeepMind%20formal--conjectures-23%20PRs%20merged-4f7cff?style=for-the-badge&labelColor=0b1020"></a>
 <a href="https://palomar-registry.org/?q=yooeonwoo"><img alt="Palomar registry" src="https://img.shields.io/badge/Palomar%20registry-80%20results%20%C2%B7%20%235%20all--time-8b5cf6?style=for-the-badge&labelColor=0b1020"></a>
 <a href="https://orcid.org/0009-0007-9145-8904"><img alt="ORCID" src="https://img.shields.io/badge/ORCID-0009--0007--9145--8904-a6ce39?style=for-the-badge&labelColor=0b1020&logo=orcid&logoColor=white"></a>
 <!-- /live:badges -->
@@ -27,7 +27,7 @@
 |---|---|---|---|---|---|
 | [`prefixsum_v2`](https://www.gpumode.com/leaderboard/541) | NVIDIA H100 | 🥇 **#1** of 31 | **717.291 µs** | +0.395 µs over #2 | `#979165` |
 | [`histogram_v2`](https://www.gpumode.com/leaderboard/539) | NVIDIA H100 | 🥈 **#2** of 32 | **11.077 µs** | +0.210 µs over #3 | `#979123` |
-| [`grayscale_v2`](https://www.gpumode.com/leaderboard/538) | NVIDIA B200 | 🥉 **#3** of 53 | **589.845 µs** | +0.487 µs over #4 | `#979179` |
+| [`grayscale_v2`](https://www.gpumode.com/leaderboard/538) | NVIDIA B200 | 🏅 **#4** of 53 | **589.845 µs** | +0.487 µs over #5 | `#979179` |
 <!-- /live:gpumode -->
 
 <details>
@@ -66,8 +66,8 @@ Machine-checked Lean 4 formalizations of **published** theorems and counterexamp
 <!-- live:oss -->
 | Repository | Contribution | Status |
 |---|---|---|
-| [**google-deepmind/formal-conjectures**](https://github.com/google-deepmind/formal-conjectures) ★1.4k | Attach machine-checked Lean 4 proofs (via Palomar) to formalized conjecture statements | ✅ [**15 merged**](https://github.com/google-deepmind/formal-conjectures/pulls?q=is%3Apr+author%3Ayooeonwoo+is%3Amerged) · 🟡 [32 in review](https://github.com/google-deepmind/formal-conjectures/pulls?q=is%3Apr+author%3Ayooeonwoo+is%3Aopen) |
-| [**lefttosolve2/open-math-agents**](https://github.com/lefttosolve2/open-math-agents) ★230 | Proofs and shorter proofs for the open-problem registry | ✅ [**49 merged**](https://github.com/lefttosolve2/open-math-agents/pulls?q=is%3Apr+author%3Ayooeonwoo+is%3Amerged) · 🟡 [2 in review](https://github.com/lefttosolve2/open-math-agents/pulls?q=is%3Apr+author%3Ayooeonwoo+is%3Aopen) |
+| [**google-deepmind/formal-conjectures**](https://github.com/google-deepmind/formal-conjectures) ★1.4k | Attach machine-checked Lean 4 proofs (via Palomar) to formalized conjecture statements | ✅ [**23 merged**](https://github.com/google-deepmind/formal-conjectures/pulls?q=is%3Apr+author%3Ayooeonwoo+is%3Amerged) · 🟡 [24 in review](https://github.com/google-deepmind/formal-conjectures/pulls?q=is%3Apr+author%3Ayooeonwoo+is%3Aopen) |
+| [**lefttosolve2/open-math-agents**](https://github.com/lefttosolve2/open-math-agents) ★236 | Proofs and shorter proofs for the open-problem registry | ✅ [**49 merged**](https://github.com/lefttosolve2/open-math-agents/pulls?q=is%3Apr+author%3Ayooeonwoo+is%3Amerged) · 🟡 [2 in review](https://github.com/lefttosolve2/open-math-agents/pulls?q=is%3Apr+author%3Ayooeonwoo+is%3Aopen) |
 | [**vllm-project/vllm**](https://github.com/vllm-project/vllm) ★97.9k | [#70509](https://github.com/vllm-project/vllm/pull/70509) [Bugfix][Frontend] Return text/plain for audio response_format=text | 🟡 in review |
 | [**BerriAI/litellm**](https://github.com/BerriAI/litellm) ★64.2k | [#54965](https://github.com/BerriAI/litellm/pull/54965) fix(azure_ai): raise upstream error on SSE error event in stream | 🟡 in review |
 | [**leanprover-community/mathlib4**](https://github.com/leanprover-community/mathlib4) ★4.7k | [#46707](https://github.com/leanprover-community/mathlib4/pull/46707) feat(Probability/Combinatorics/BinomialRandomGraph): number of edges is binomial | 🟡 in review |
@@ -75,7 +75,7 @@ Machine-checked Lean 4 formalizations of **published** theorems and counterexamp
 
 <!-- live:deepmind -->
 <details>
-<summary><b>All 15 merged <code>google-deepmind/formal-conjectures</code> PRs</b></summary>
+<summary><b>All 23 merged <code>google-deepmind/formal-conjectures</code> PRs</b></summary>
 
 | PR | Merged (UTC) | Change |
 |---|---|---|
@@ -94,6 +94,14 @@ Machine-checked Lean 4 formalizations of **published** theorems and counterexamp
 | [#8669](https://github.com/google-deepmind/formal-conjectures/pull/8669) | 2026-11-30 16:58 | chore(GreensOpenProblems/91): link Palomar formal proof for FKNSS friendly bisections |
 | [#8647](https://github.com/google-deepmind/formal-conjectures/pull/8647) | 2026-11-30 17:04 | feat(ErdosProblems/723): link formal proof for `erdos_723.variants.bruck_ryser` |
 | [#8582](https://github.com/google-deepmind/formal-conjectures/pull/8582) | 2026-11-30 17:23 | feat(Arxiv/2607.27197/MaxwellConjecture): link Palomar formal proof of three_equal_magnitudes |
+| [#8585](https://github.com/google-deepmind/formal-conjectures/pull/8585) | 2026-11-30 18:36 | feat(GreensOpenProblems/16): link Palomar formal proof of green_16_upper_bound |
+| [#8726](https://github.com/google-deepmind/formal-conjectures/pull/8726) | 2026-11-30 19:29 | feat(Wikipedia/ButsonHadamardMatrix): link Palomar formal proof of not_forall_odd_prime_mul_exists |
+| [#8690](https://github.com/google-deepmind/formal-conjectures/pull/8690) | 2026-11-30 19:32 | feat(Other/GerstenhaberThreeMatrices): link Palomar formal proof of finrank_adjoin_pair_le |
+| [#8729](https://github.com/google-deepmind/formal-conjectures/pull/8729) | 2026-11-30 19:48 | feat(Arxiv/2604.08040): link Palomar formal proof for nilpotent_of_cyc_lt and solvable_of_cyc_lt_two_pow_succ |
+| [#8735](https://github.com/google-deepmind/formal-conjectures/pull/8735) | 2026-11-30 19:48 | feat(Wikipedia/InverseGalois): link Palomar formal proof for abelian and cyclic groups |
+| [#8706](https://github.com/google-deepmind/formal-conjectures/pull/8706) | 2026-11-30 19:57 | feat(Wikipedia/AgohGiuga): link Palomar formal proof for equivalence and Giuga characterizations |
+| [#8714](https://github.com/google-deepmind/formal-conjectures/pull/8714) | 2026-11-30 19:57 | feat(Wikipedia/VizingConjecture): link Palomar formal proof for Suen-Tarr and Clark-Suen bounds |
+| [#8705](https://github.com/google-deepmind/formal-conjectures/pull/8705) | 2026-11-30 19:57 | feat(GreensOpenProblems/2): link Palomar formal proof for Ruzsa, Choi, and Erdos upper bounds |
 
 </details>
 <!-- /live:deepmind -->
@@ -134,7 +142,7 @@ Machine-checked Lean 4 formalizations of **published** theorems and counterexamp
 </picture>
 
 <!-- live:updated -->
-<sub>Live numbers 2026-12-01 03:28 KST · refreshed every 6 h by <a href=".github/workflows/refresh.yml">a GitHub Action</a> from the GPU MODE, GitHub, Palomar and ORCID public APIs.</sub>
+<sub>Live numbers 2026-12-01 09:59 KST · refreshed every 6 h by <a href=".github/workflows/refresh.yml">a GitHub Action</a> from the GPU MODE, GitHub, Palomar and ORCID public APIs.</sub>
 <!-- /live:updated -->
 
 </div>

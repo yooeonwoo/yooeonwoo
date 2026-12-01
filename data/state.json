@@ -1,11 +1,14 @@
 {
  "github": {
-  "contributions_year": 4475,
-  "ext_merged": 64,
-  "ext_open": 45,
+  "contributions_year": 4503,
+  "ext_merged": 72,
+  "ext_open": 37,
   "fc_links": {
    "8582": [
     "PALOMAR-2026-11-28-000045"
+   ],
+   "8585": [
+    "PALOMAR-2026-11-28-000055"
    ],
    "8612": [
     "PALOMAR-2026-11-28-000081"
@@ -48,9 +51,30 @@
    ],
    "8669": [
     "PALOMAR-2026-11-29-000069"
+   ],
+   "8690": [
+    "PALOMAR-2026-11-29-000115"
+   ],
+   "8705": [
+    "PALOMAR-2026-11-29-000137"
+   ],
+   "8706": [
+    "PALOMAR-2026-11-30-000001"
+   ],
+   "8714": [
+    "PALOMAR-2026-11-30-000005"
+   ],
+   "8726": [
+    "PALOMAR-2026-11-30-000032"
+   ],
+   "8729": [
+    "PALOMAR-2026-11-30-000036"
+   ],
+   "8735": [
+    "PALOMAR-2026-11-30-000039"
    ]
   },
-  "fc_merged": 15,
+  "fc_merged": 23,
   "fc_merged_list": [
    {
     "merged_at": "2026-11-29T18:23:48Z",
@@ -141,9 +165,57 @@
     "number": 8582,
     "title": "feat(Arxiv/2607.27197/MaxwellConjecture): link Palomar formal proof of three_equal_magnitudes",
     "url": "https://github.com/google-deepmind/formal-conjectures/pull/8582"
+   },
+   {
+    "merged_at": "2026-11-30T18:36:30Z",
+    "number": 8585,
+    "title": "feat(GreensOpenProblems/16): link Palomar formal proof of green_16_upper_bound",
+    "url": "https://github.com/google-deepmind/formal-conjectures/pull/8585"
+   },
+   {
+    "merged_at": "2026-11-30T19:29:21Z",
+    "number": 8726,
+    "title": "feat(Wikipedia/ButsonHadamardMatrix): link Palomar formal proof of not_forall_odd_prime_mul_exists",
+    "url": "https://github.com/google-deepmind/formal-conjectures/pull/8726"
+   },
+   {
+    "merged_at": "2026-11-30T19:32:35Z",
+    "number": 8690,
+    "title": "feat(Other/GerstenhaberThreeMatrices): link Palomar formal proof of finrank_adjoin_pair_le",
+    "url": "https://github.com/google-deepmind/formal-conjectures/pull/8690"
+   },
+   {
+    "merged_at": "2026-11-30T19:48:07Z",
+    "number": 8729,
+    "title": "feat(Arxiv/2604.08040): link Palomar formal proof for nilpotent_of_cyc_lt and solvable_of_cyc_lt_two_pow_succ",
+    "url": "https://github.com/google-deepmind/formal-conjectures/pull/8729"
+   },
+   {
+    "merged_at": "2026-11-30T19:48:07Z",
+    "number": 8735,
+    "title": "feat(Wikipedia/InverseGalois): link Palomar formal proof for abelian and cyclic groups",
+    "url": "https://github.com/google-deepmind/formal-conjectures/pull/8735"
+   },
+   {
+    "merged_at": "2026-11-30T19:57:06Z",
+    "number": 8706,
+    "title": "feat(Wikipedia/AgohGiuga): link Palomar formal proof for equivalence and Giuga characterizations",
+    "url": "https://github.com/google-deepmind/formal-conjectures/pull/8706"
+   },
+   {
+    "merged_at": "2026-11-30T19:57:06Z",
+    "number": 8714,
+    "title": "feat(Wikipedia/VizingConjecture): link Palomar formal proof for Suen-Tarr and Clark-Suen bounds",
+    "url": "https://github.com/google-deepmind/formal-conjectures/pull/8714"
+   },
+   {
+    "merged_at": "2026-11-30T19:57:10Z",
+    "number": 8705,
+    "title": "feat(GreensOpenProblems/2): link Palomar formal proof for Ruzsa, Choi, and Erdos upper bounds",
+    "url": "https://github.com/google-deepmind/formal-conjectures/pull/8705"
    }
   ],
-  "fc_open": 32,
+  "fc_open": 24,
   "lean_repos": 147,
   "oma_merged": 49,
   "oma_open": 2,
@@ -151,13 +223,13 @@
   "public_repos": 221,
   "stars": {
    "google-deepmind/formal-conjectures": 1442,
-   "lefttosolve2/open-math-agents": 230
+   "lefttosolve2/open-math-agents": 236
   },
   "watched_prs": [
    {
     "number": 70509,
     "repo": "vllm-project/vllm",
-    "stars": 97911,
+    "stars": 97921,
     "state": "open",
     "title": "[Bugfix][Frontend] Return text/plain for audio response_format=text",
     "url": "https://github.com/vllm-project/vllm/pull/70509"
@@ -165,7 +237,7 @@
    {
     "number": 51411,
     "repo": "huggingface/transformers",
-    "stars": 169434,
+    "stars": 169441,
     "state": "closed",
     "title": "Fix recurrent state rollback on single-token linear-attention decode",
     "url": "https://github.com/huggingface/transformers/pull/51411"
@@ -173,7 +245,7 @@
    {
     "number": 54965,
     "repo": "BerriAI/litellm",
-    "stars": 64186,
+    "stars": 64198,
     "state": "open",
     "title": "fix(azure_ai): raise upstream error on SSE error event in stream",
     "url": "https://github.com/BerriAI/litellm/pull/54965"
@@ -181,7 +253,7 @@
    {
     "number": 46707,
     "repo": "leanprover-community/mathlib4",
-    "stars": 4722,
+    "stars": 4723,
     "state": "open",
     "title": "feat(Probability/Combinatorics/BinomialRandomGraph): number of edges is binomial",
     "url": "https://github.com/leanprover-community/mathlib4/pull/46707"
@@ -219,12 +291,12 @@
    {
     "desc": "RGB → grayscale · fp32",
     "field": 53,
-    "gap_us": 0.36570004054473865,
+    "gap_us": 0.36265452702834156,
     "gpu": "B200",
     "id": 538,
     "lead_us": 0.48711068100393706,
     "name": "grayscale_v2",
-    "rank": 3,
+    "rank": 4,
     "score_us": 589.845339457194,
     "submission_id": 979179,
     "url": "https://www.gpumode.com/leaderboard/538"
@@ -1073,29 +1145,29 @@
    }
   ],
   "rank": 5,
-  "rank_at": "2026-11-30T11:09:21+09:00",
-  "rank_total": 1785,
-  "recent_mine": 65,
+  "rank_at": "2026-12-01T09:59:43+09:00",
+  "rank_total": 1815,
+  "recent_mine": 68,
   "recent_n": 200,
   "registry_total": 1815
  },
  "sources": {
   "github": {
-   "at": "2026-12-01T03:28:11+09:00",
+   "at": "2026-12-01T09:59:43+09:00",
    "ok": true
   },
   "gpumode": {
-   "at": "2026-12-01T03:28:11+09:00",
+   "at": "2026-12-01T09:59:43+09:00",
    "ok": true
   },
   "orcid": {
-   "at": "2026-12-01T03:28:11+09:00",
+   "at": "2026-12-01T09:59:43+09:00",
    "ok": true
   },
   "palomar": {
-   "at": "2026-12-01T03:28:11+09:00",
+   "at": "2026-12-01T09:59:43+09:00",
    "ok": true
   }
  },
- "updated": "2026-12-01T03:28:11+09:00"
+ "updated": "2026-12-01T09:59:43+09:00"
 }
