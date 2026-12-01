@@ -1,9 +1,10 @@
 {
  "github": {
-  "contributions_year": 4844,
-  "ext_merged": 87,
-  "ext_open": 56,
+  "contributions_year": 4951,
+  "ext_merged": 109,
+  "ext_open": 34,
   "fc_links": {
+   "8551": [],
    "8568": [
     "PALOMAR-2026-11-28-000038",
     "PALOMAR-2026-11-29-000086"
@@ -13,6 +14,9 @@
    ],
    "8585": [
     "PALOMAR-2026-11-28-000055"
+   ],
+   "8604": [
+    "PALOMAR-2026-11-28-000066"
    ],
    "8612": [
     "PALOMAR-2026-11-28-000081"
@@ -29,6 +33,11 @@
    "8628": [
     "PALOMAR-2026-11-28-000099"
    ],
+   "8629": [
+    "PALOMAR-2026-11-28-000102",
+    "PALOMAR-2026-11-28-000104",
+    "PALOMAR-2026-11-29-000047"
+   ],
    "8640": [
     "PALOMAR-2026-11-29-000024"
    ],
@@ -41,6 +50,10 @@
    "8647": [
     "PALOMAR-2026-11-29-000027"
    ],
+   "8649": [
+    "PALOMAR-2026-11-29-000028",
+    "PALOMAR-2026-11-29-000056"
+   ],
    "8653": [
     "PALOMAR-2026-11-29-000031"
    ],
@@ -50,11 +63,21 @@
    "8659": [
     "PALOMAR-2026-11-29-000042"
    ],
+   "8660": [
+    "PALOMAR-2026-11-29-000046",
+    "PALOMAR-2026-11-29-000055"
+   ],
    "8661": [
     "PALOMAR-2026-11-29-000048"
    ],
    "8664": [
     "PALOMAR-2026-11-29-000053"
+   ],
+   "8665": [
+    "PALOMAR-2026-11-29-000054"
+   ],
+   "8667": [
+    "PALOMAR-2026-11-29-000057"
    ],
    "8669": [
     "PALOMAR-2026-11-29-000069"
@@ -81,7 +104,7 @@
     "PALOMAR-2026-11-30-000039"
    ]
   },
-  "fc_merged": 25,
+  "fc_merged": 32,
   "fc_merged_list": [
    {
     "merged_at": "2026-11-29T18:23:48Z",
@@ -232,23 +255,65 @@
     "number": 8568,
     "title": "feat(Wikipedia/InscribedSquare): link Palomar formal proofs of exists_inscribed_square_of_C2 and exists_inscribed_rectangle",
     "url": "https://github.com/google-deepmind/formal-conjectures/pull/8568"
+   },
+   {
+    "merged_at": "2026-12-01T12:55:34Z",
+    "number": 8629,
+    "title": "feat(ErdosProblems/503): link formal proofs for R2, R3, and Blokhuis upper bound",
+    "url": "https://github.com/google-deepmind/formal-conjectures/pull/8629"
+   },
+   {
+    "merged_at": "2026-12-01T12:55:34Z",
+    "number": 8665,
+    "title": "feat(Wikipedia/LehmerMahlerMeasureProblem): link formal proofs for Smyth and odd-coefficient theorems",
+    "url": "https://github.com/google-deepmind/formal-conjectures/pull/8665"
+   },
+   {
+    "merged_at": "2026-12-01T12:56:12Z",
+    "number": 8604,
+    "title": "feat(Wikipedia/PierceBirkhoff): link Palomar formal proof of pierce_birkhoff_conjecture_dim_two",
+    "url": "https://github.com/google-deepmind/formal-conjectures/pull/8604"
+   },
+   {
+    "merged_at": "2026-12-01T13:15:06Z",
+    "number": 8649,
+    "title": "feat(ErdosProblems/148): link formal proofs for lower and upper bounds",
+    "url": "https://github.com/google-deepmind/formal-conjectures/pull/8649"
+   },
+   {
+    "merged_at": "2026-12-01T13:24:15Z",
+    "number": 8667,
+    "title": "feat(Wikipedia/BorsukConjecture): link formal proof for Lassak's 4D nine-part bound",
+    "url": "https://github.com/google-deepmind/formal-conjectures/pull/8667"
+   },
+   {
+    "merged_at": "2026-12-01T13:40:55Z",
+    "number": 8660,
+    "title": "feat(Wikipedia/HedetniemiConjecture): link formal proofs for Shitov and El-Zahar–Sauer theorems",
+    "url": "https://github.com/google-deepmind/formal-conjectures/pull/8660"
+   },
+   {
+    "merged_at": "2026-12-01T14:01:58Z",
+    "number": 8551,
+    "title": "feat(OpenQuantumProblems/4): formalize catalytic majorization",
+    "url": "https://github.com/google-deepmind/formal-conjectures/pull/8551"
    }
   ],
-  "fc_open": 22,
+  "fc_open": 15,
   "lean_repos": 147,
   "oma_merged": 49,
   "oma_open": 2,
   "own_repos": 174,
   "public_repos": 223,
   "stars": {
-   "google-deepmind/formal-conjectures": 1443,
-   "lefttosolve2/open-math-agents": 238
+   "google-deepmind/formal-conjectures": 1445,
+   "lefttosolve2/open-math-agents": 248
   },
   "watched_prs": [
    {
     "number": 70509,
     "repo": "vllm-project/vllm",
-    "stars": 97957,
+    "stars": 97969,
     "state": "open",
     "title": "[Bugfix][Frontend] Return text/plain for audio response_format=text",
     "url": "https://github.com/vllm-project/vllm/pull/70509"
@@ -256,7 +321,7 @@
    {
     "number": 51411,
     "repo": "huggingface/transformers",
-    "stars": 169470,
+    "stars": 169484,
     "state": "closed",
     "title": "Fix recurrent state rollback on single-token linear-attention decode",
     "url": "https://github.com/huggingface/transformers/pull/51411"
@@ -264,7 +329,7 @@
    {
     "number": 54965,
     "repo": "BerriAI/litellm",
-    "stars": 64253,
+    "stars": 64265,
     "state": "open",
     "title": "fix(azure_ai): raise upstream error on SSE error event in stream",
     "url": "https://github.com/BerriAI/litellm/pull/54965"
@@ -272,7 +337,7 @@
    {
     "number": 46707,
     "repo": "leanprover-community/mathlib4",
-    "stars": 4728,
+    "stars": 4732,
     "state": "open",
     "title": "feat(Probability/Combinatorics/BinomialRandomGraph): number of edges is binomial",
     "url": "https://github.com/leanprover-community/mathlib4/pull/46707"
@@ -1172,21 +1237,21 @@
  },
  "sources": {
   "github": {
-   "at": "2026-12-01T21:38:29+09:00",
+   "at": "2026-12-02T03:35:01+09:00",
    "ok": true
   },
   "gpumode": {
-   "at": "2026-12-01T21:38:29+09:00",
+   "at": "2026-12-02T03:35:01+09:00",
    "ok": true
   },
   "orcid": {
-   "at": "2026-12-01T21:38:29+09:00",
+   "at": "2026-12-02T03:35:01+09:00",
    "ok": true
   },
   "palomar": {
-   "at": "2026-12-01T21:38:29+09:00",
+   "at": "2026-12-02T03:35:01+09:00",
    "ok": true
   }
  },
- "updated": "2026-12-01T21:38:29+09:00"
+ "updated": "2026-12-02T03:35:01+09:00"
 }
