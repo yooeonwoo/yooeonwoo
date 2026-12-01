@@ -1,9 +1,13 @@
 {
  "github": {
-  "contributions_year": 4604,
-  "ext_merged": 72,
-  "ext_open": 39,
+  "contributions_year": 4844,
+  "ext_merged": 87,
+  "ext_open": 56,
   "fc_links": {
+   "8568": [
+    "PALOMAR-2026-11-28-000038",
+    "PALOMAR-2026-11-29-000086"
+   ],
    "8582": [
     "PALOMAR-2026-11-28-000045"
    ],
@@ -49,6 +53,9 @@
    "8661": [
     "PALOMAR-2026-11-29-000048"
    ],
+   "8664": [
+    "PALOMAR-2026-11-29-000053"
+   ],
    "8669": [
     "PALOMAR-2026-11-29-000069"
    ],
@@ -74,7 +81,7 @@
     "PALOMAR-2026-11-30-000039"
    ]
   },
-  "fc_merged": 23,
+  "fc_merged": 25,
   "fc_merged_list": [
    {
     "merged_at": "2026-11-29T18:23:48Z",
@@ -213,23 +220,35 @@
     "number": 8705,
     "title": "feat(GreensOpenProblems/2): link Palomar formal proof for Ruzsa, Choi, and Erdos upper bounds",
     "url": "https://github.com/google-deepmind/formal-conjectures/pull/8705"
+   },
+   {
+    "merged_at": "2026-12-01T09:45:07Z",
+    "number": 8664,
+    "title": "feat(Wikipedia/ReconstructionConjecture): link formal proof for Kelly's tree reconstruction theorem",
+    "url": "https://github.com/google-deepmind/formal-conjectures/pull/8664"
+   },
+   {
+    "merged_at": "2026-12-01T09:56:38Z",
+    "number": 8568,
+    "title": "feat(Wikipedia/InscribedSquare): link Palomar formal proofs of exists_inscribed_square_of_C2 and exists_inscribed_rectangle",
+    "url": "https://github.com/google-deepmind/formal-conjectures/pull/8568"
    }
   ],
-  "fc_open": 24,
+  "fc_open": 22,
   "lean_repos": 147,
   "oma_merged": 49,
   "oma_open": 2,
   "own_repos": 174,
-  "public_repos": 221,
+  "public_repos": 223,
   "stars": {
-   "google-deepmind/formal-conjectures": 1442,
+   "google-deepmind/formal-conjectures": 1443,
    "lefttosolve2/open-math-agents": 238
   },
   "watched_prs": [
    {
     "number": 70509,
     "repo": "vllm-project/vllm",
-    "stars": 97931,
+    "stars": 97957,
     "state": "open",
     "title": "[Bugfix][Frontend] Return text/plain for audio response_format=text",
     "url": "https://github.com/vllm-project/vllm/pull/70509"
@@ -237,7 +256,7 @@
    {
     "number": 51411,
     "repo": "huggingface/transformers",
-    "stars": 169449,
+    "stars": 169470,
     "state": "closed",
     "title": "Fix recurrent state rollback on single-token linear-attention decode",
     "url": "https://github.com/huggingface/transformers/pull/51411"
@@ -245,7 +264,7 @@
    {
     "number": 54965,
     "repo": "BerriAI/litellm",
-    "stars": 64221,
+    "stars": 64253,
     "state": "open",
     "title": "fix(azure_ai): raise upstream error on SSE error event in stream",
     "url": "https://github.com/BerriAI/litellm/pull/54965"
@@ -253,7 +272,7 @@
    {
     "number": 46707,
     "repo": "leanprover-community/mathlib4",
-    "stars": 4725,
+    "stars": 4728,
     "state": "open",
     "title": "feat(Probability/Combinatorics/BinomialRandomGraph): number of edges is binomial",
     "url": "https://github.com/leanprover-community/mathlib4/pull/46707"
@@ -1153,21 +1172,21 @@
  },
  "sources": {
   "github": {
-   "at": "2026-12-01T15:45:42+09:00",
+   "at": "2026-12-01T21:38:29+09:00",
    "ok": true
   },
   "gpumode": {
-   "at": "2026-12-01T15:45:42+09:00",
+   "at": "2026-12-01T21:38:29+09:00",
    "ok": true
   },
   "orcid": {
-   "at": "2026-12-01T15:45:42+09:00",
+   "at": "2026-12-01T21:38:29+09:00",
    "ok": true
   },
   "palomar": {
-   "at": "2026-12-01T15:45:42+09:00",
+   "at": "2026-12-01T21:38:29+09:00",
    "ok": true
   }
  },
- "updated": "2026-12-01T15:45:42+09:00"
+ "updated": "2026-12-01T21:38:29+09:00"
 }
