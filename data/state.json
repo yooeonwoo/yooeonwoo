@@ -1,8 +1,8 @@
 {
  "github": {
-  "contributions_year": 4951,
-  "ext_merged": 109,
-  "ext_open": 34,
+  "contributions_year": 5004,
+  "ext_merged": 115,
+  "ext_open": 28,
   "fc_links": {
    "8551": [],
    "8568": [
@@ -14,6 +14,9 @@
    ],
    "8585": [
     "PALOMAR-2026-11-28-000055"
+   ],
+   "8603": [
+    "PALOMAR-2026-11-28-000065"
    ],
    "8604": [
     "PALOMAR-2026-11-28-000066"
@@ -54,6 +57,10 @@
     "PALOMAR-2026-11-29-000028",
     "PALOMAR-2026-11-29-000056"
    ],
+   "8651": [
+    "PALOMAR-2026-11-29-000029",
+    "PALOMAR-2026-11-29-000032"
+   ],
    "8653": [
     "PALOMAR-2026-11-29-000031"
    ],
@@ -69,6 +76,9 @@
    ],
    "8661": [
     "PALOMAR-2026-11-29-000048"
+   ],
+   "8662": [
+    "PALOMAR-2026-11-29-000051"
    ],
    "8664": [
     "PALOMAR-2026-11-29-000053"
@@ -104,7 +114,7 @@
     "PALOMAR-2026-11-30-000039"
    ]
   },
-  "fc_merged": 32,
+  "fc_merged": 35,
   "fc_merged_list": [
    {
     "merged_at": "2026-11-29T18:23:48Z",
@@ -297,23 +307,41 @@
     "number": 8551,
     "title": "feat(OpenQuantumProblems/4): formalize catalytic majorization",
     "url": "https://github.com/google-deepmind/formal-conjectures/pull/8551"
+   },
+   {
+    "merged_at": "2026-12-01T23:39:13Z",
+    "number": 8603,
+    "title": "feat(Arxiv/2208.14736): link Palomar formal proof of zariski_cancellation_problem.variants.dim_two",
+    "url": "https://github.com/google-deepmind/formal-conjectures/pull/8603"
+   },
+   {
+    "merged_at": "2026-12-02T00:24:22Z",
+    "number": 8651,
+    "title": "feat(ErdosProblems/628): link formal proofs for k_5_a_3_b_3 and independence_number_2",
+    "url": "https://github.com/google-deepmind/formal-conjectures/pull/8651"
+   },
+   {
+    "merged_at": "2026-12-02T00:25:26Z",
+    "number": 8662,
+    "title": "feat(ErdosProblems/118): link formal proof for `erdos_118` and `erdos_118.variants.larson`",
+    "url": "https://github.com/google-deepmind/formal-conjectures/pull/8662"
    }
   ],
-  "fc_open": 15,
+  "fc_open": 12,
   "lean_repos": 147,
   "oma_merged": 49,
   "oma_open": 2,
   "own_repos": 174,
   "public_repos": 223,
   "stars": {
-   "google-deepmind/formal-conjectures": 1445,
-   "lefttosolve2/open-math-agents": 248
+   "google-deepmind/formal-conjectures": 1446,
+   "lefttosolve2/open-math-agents": 259
   },
   "watched_prs": [
    {
     "number": 70509,
     "repo": "vllm-project/vllm",
-    "stars": 97969,
+    "stars": 97982,
     "state": "open",
     "title": "[Bugfix][Frontend] Return text/plain for audio response_format=text",
     "url": "https://github.com/vllm-project/vllm/pull/70509"
@@ -321,7 +349,7 @@
    {
     "number": 51411,
     "repo": "huggingface/transformers",
-    "stars": 169484,
+    "stars": 169491,
     "state": "closed",
     "title": "Fix recurrent state rollback on single-token linear-attention decode",
     "url": "https://github.com/huggingface/transformers/pull/51411"
@@ -329,7 +357,7 @@
    {
     "number": 54965,
     "repo": "BerriAI/litellm",
-    "stars": 64265,
+    "stars": 64275,
     "state": "open",
     "title": "fix(azure_ai): raise upstream error on SSE error event in stream",
     "url": "https://github.com/BerriAI/litellm/pull/54965"
@@ -337,7 +365,7 @@
    {
     "number": 46707,
     "repo": "leanprover-community/mathlib4",
-    "stars": 4732,
+    "stars": 4734,
     "state": "open",
     "title": "feat(Probability/Combinatorics/BinomialRandomGraph): number of edges is binomial",
     "url": "https://github.com/leanprover-community/mathlib4/pull/46707"
@@ -1229,29 +1257,29 @@
    }
   ],
   "rank": 5,
-  "rank_at": "2026-12-01T09:59:43+09:00",
-  "rank_total": 1815,
+  "rank_at": "2026-12-02T09:55:19+09:00",
+  "rank_total": 1816,
   "recent_mine": 68,
   "recent_n": 200,
-  "registry_total": 1815
+  "registry_total": 1816
  },
  "sources": {
   "github": {
-   "at": "2026-12-02T03:35:01+09:00",
+   "at": "2026-12-02T09:55:19+09:00",
    "ok": true
   },
   "gpumode": {
-   "at": "2026-12-02T03:35:01+09:00",
+   "at": "2026-12-02T09:55:19+09:00",
    "ok": true
   },
   "orcid": {
-   "at": "2026-12-02T03:35:01+09:00",
+   "at": "2026-12-02T09:55:19+09:00",
    "ok": true
   },
   "palomar": {
-   "at": "2026-12-02T03:35:01+09:00",
+   "at": "2026-12-02T09:55:19+09:00",
    "ok": true
   }
  },
- "updated": "2026-12-02T03:35:01+09:00"
+ "updated": "2026-12-02T09:55:19+09:00"
 }
