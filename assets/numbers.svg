@@ -35,7 +35,7 @@
   </defs>
   <text class="mono" x="40" y="58" font-size="13" letter-spacing="3" fill="#7dd3fc">OPEN SOURCE  ×  FORMAL MATH</text>
   <text class="sans" x="40" y="98" font-size="31" font-weight="800" fill="#f8fafc">By the numbers</text>
-  <text class="mono" x="1160" y="58" font-size="12.5" fill="#94a3b8" text-anchor="end">updated 2026-12-02 21:38 KST</text>
+  <text class="mono" x="1160" y="58" font-size="12.5" fill="#94a3b8" text-anchor="end">updated 2026-12-03 03:36 KST</text>
   <text class="mono" x="1160" y="84" font-size="12.5" fill="#64748b" text-anchor="end">pulled from public APIs, not typed by hand</text>
     <g class="pop" style="animation-delay:0.10s">
       <rect x="36" y="122" width="360" height="118" rx="16" fill="#0a1022" stroke="#334155" stroke-opacity=".75"/>
