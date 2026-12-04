@@ -1,6 +1,6 @@
 {
  "github": {
-  "contributions_year": 5569,
+  "contributions_year": 5572,
   "ext_merged": 115,
   "ext_open": 28,
   "fc_links": {
@@ -335,13 +335,13 @@
   "public_repos": 224,
   "stars": {
    "google-deepmind/formal-conjectures": 1451,
-   "lefttosolve2/open-math-agents": 286
+   "lefttosolve2/open-math-agents": 288
   },
   "watched_prs": [
    {
     "number": 70509,
     "repo": "vllm-project/vllm",
-    "stars": 98160,
+    "stars": 98191,
     "state": "open",
     "title": "[Bugfix][Frontend] Return text/plain for audio response_format=text",
     "url": "https://github.com/vllm-project/vllm/pull/70509"
@@ -349,7 +349,7 @@
    {
     "number": 51411,
     "repo": "huggingface/transformers",
-    "stars": 169611,
+    "stars": 169619,
     "state": "closed",
     "title": "Fix recurrent state rollback on single-token linear-attention decode",
     "url": "https://github.com/huggingface/transformers/pull/51411"
@@ -357,7 +357,7 @@
    {
     "number": 54965,
     "repo": "BerriAI/litellm",
-    "stars": 64459,
+    "stars": 64482,
     "state": "open",
     "title": "fix(azure_ai): raise upstream error on SSE error event in stream",
     "url": "https://github.com/BerriAI/litellm/pull/54965"
@@ -365,7 +365,7 @@
    {
     "number": 46707,
     "repo": "leanprover-community/mathlib4",
-    "stars": 4749,
+    "stars": 4750,
     "state": "open",
     "title": "feat(Probability/Combinatorics/BinomialRandomGraph): number of edges is binomial",
     "url": "https://github.com/leanprover-community/mathlib4/pull/46707"
@@ -1261,25 +1261,25 @@
   "rank_total": 1949,
   "recent_mine": 18,
   "recent_n": 200,
-  "registry_total": 1961
+  "registry_total": 1995
  },
  "sources": {
   "github": {
-   "at": "2026-12-04T15:33:23+09:00",
+   "at": "2026-12-04T21:29:13+09:00",
    "ok": true
   },
   "gpumode": {
-   "at": "2026-12-04T15:33:23+09:00",
+   "at": "2026-12-04T21:29:13+09:00",
    "ok": true
   },
   "orcid": {
-   "at": "2026-12-04T15:33:23+09:00",
+   "at": "2026-12-04T21:29:13+09:00",
    "ok": true
   },
   "palomar": {
-   "at": "2026-12-04T15:33:23+09:00",
+   "at": "2026-12-04T21:29:13+09:00",
    "ok": true
   }
  },
- "updated": "2026-12-04T15:33:23+09:00"
+ "updated": "2026-12-04T21:29:13+09:00"
 }
