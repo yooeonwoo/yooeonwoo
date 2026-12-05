@@ -1,6 +1,6 @@
 {
  "github": {
-  "contributions_year": 5603,
+  "contributions_year": 5622,
   "ext_merged": 115,
   "ext_open": 28,
   "fc_links": {
@@ -334,14 +334,14 @@
   "own_repos": 175,
   "public_repos": 224,
   "stars": {
-   "google-deepmind/formal-conjectures": 1452,
-   "lefttosolve2/open-math-agents": 290
+   "google-deepmind/formal-conjectures": 1453,
+   "lefttosolve2/open-math-agents": 292
   },
   "watched_prs": [
    {
     "number": 70509,
     "repo": "vllm-project/vllm",
-    "stars": 98207,
+    "stars": 98219,
     "state": "open",
     "title": "[Bugfix][Frontend] Return text/plain for audio response_format=text",
     "url": "https://github.com/vllm-project/vllm/pull/70509"
@@ -357,7 +357,7 @@
    {
     "number": 54965,
     "repo": "BerriAI/litellm",
-    "stars": 64504,
+    "stars": 64505,
     "state": "open",
     "title": "fix(azure_ai): raise upstream error on SSE error event in stream",
     "url": "https://github.com/BerriAI/litellm/pull/54965"
@@ -365,7 +365,7 @@
    {
     "number": 46707,
     "repo": "leanprover-community/mathlib4",
-    "stars": 4750,
+    "stars": 4755,
     "state": "open",
     "title": "feat(Probability/Combinatorics/BinomialRandomGraph): number of edges is binomial",
     "url": "https://github.com/leanprover-community/mathlib4/pull/46707"
@@ -1257,29 +1257,29 @@
    }
   ],
   "rank": 5,
-  "rank_at": "2026-12-04T10:12:45+09:00",
-  "rank_total": 1949,
-  "recent_mine": 18,
+  "rank_at": "2026-12-05T09:41:28+09:00",
+  "rank_total": 2041,
+  "recent_mine": 0,
   "recent_n": 200,
-  "registry_total": 2023
+  "registry_total": 2041
  },
  "sources": {
   "github": {
-   "at": "2026-12-05T03:26:28+09:00",
+   "at": "2026-12-05T09:41:28+09:00",
    "ok": true
   },
   "gpumode": {
-   "at": "2026-12-05T03:26:28+09:00",
+   "at": "2026-12-05T09:41:28+09:00",
    "ok": true
   },
   "orcid": {
-   "at": "2026-12-05T03:26:28+09:00",
+   "at": "2026-12-05T09:41:28+09:00",
    "ok": true
   },
   "palomar": {
-   "at": "2026-12-05T03:26:28+09:00",
+   "at": "2026-12-05T09:41:28+09:00",
    "ok": true
   }
  },
- "updated": "2026-12-05T03:26:28+09:00"
+ "updated": "2026-12-05T09:41:28+09:00"
 }
