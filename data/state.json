@@ -1,8 +1,8 @@
 {
  "github": {
-  "contributions_year": 5763,
+  "contributions_year": 5863,
   "ext_merged": 119,
-  "ext_open": 24,
+  "ext_open": 23,
   "fc_links": {
    "8551": [],
    "8568": [
@@ -372,14 +372,14 @@
   "own_repos": 175,
   "public_repos": 224,
   "stars": {
-   "google-deepmind/formal-conjectures": 1499,
-   "lefttosolve2/open-math-agents": 343
+   "google-deepmind/formal-conjectures": 1500,
+   "lefttosolve2/open-math-agents": 345
   },
   "watched_prs": [
    {
     "number": 70509,
     "repo": "vllm-project/vllm",
-    "stars": 98531,
+    "stars": 98551,
     "state": "open",
     "title": "[Bugfix][Frontend] Return text/plain for audio response_format=text",
     "url": "https://github.com/vllm-project/vllm/pull/70509"
@@ -387,7 +387,7 @@
    {
     "number": 51411,
     "repo": "huggingface/transformers",
-    "stars": 169783,
+    "stars": 169802,
     "state": "closed",
     "title": "Fix recurrent state rollback on single-token linear-attention decode",
     "url": "https://github.com/huggingface/transformers/pull/51411"
@@ -395,7 +395,7 @@
    {
     "number": 54965,
     "repo": "BerriAI/litellm",
-    "stars": 64785,
+    "stars": 64811,
     "state": "open",
     "title": "fix(azure_ai): raise upstream error on SSE error event in stream",
     "url": "https://github.com/BerriAI/litellm/pull/54965"
@@ -403,7 +403,7 @@
    {
     "number": 46707,
     "repo": "leanprover-community/mathlib4",
-    "stars": 4797,
+    "stars": 4801,
     "state": "open",
     "title": "feat(Probability/Combinatorics/BinomialRandomGraph): number of edges is binomial",
     "url": "https://github.com/leanprover-community/mathlib4/pull/46707"
@@ -1299,25 +1299,25 @@
   "rank_total": 2370,
   "recent_mine": 0,
   "recent_n": 200,
-  "registry_total": 2389
+  "registry_total": 2404
  },
  "sources": {
   "github": {
-   "at": "2026-12-09T15:39:56+09:00",
+   "at": "2026-12-09T21:34:41+09:00",
    "ok": true
   },
   "gpumode": {
-   "at": "2026-12-09T15:39:56+09:00",
+   "at": "2026-12-09T21:34:41+09:00",
    "ok": true
   },
   "orcid": {
-   "at": "2026-12-09T15:39:56+09:00",
+   "at": "2026-12-09T21:34:41+09:00",
    "ok": true
   },
   "palomar": {
-   "at": "2026-12-09T15:39:56+09:00",
+   "at": "2026-12-09T21:34:41+09:00",
    "ok": true
   }
  },
- "updated": "2026-12-09T15:39:56+09:00"
+ "updated": "2026-12-09T21:34:41+09:00"
 }

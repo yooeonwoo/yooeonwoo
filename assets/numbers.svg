@@ -35,7 +35,7 @@
   </defs>
   <text class="mono" x="40" y="58" font-size="13" letter-spacing="3" fill="#7dd3fc">OPEN SOURCE  ×  FORMAL MATH</text>
   <text class="sans" x="40" y="98" font-size="31" font-weight="800" fill="#f8fafc">By the numbers</text>
-  <text class="mono" x="1160" y="58" font-size="12.5" fill="#94a3b8" text-anchor="end">updated 2026-12-09 15:39 KST</text>
+  <text class="mono" x="1160" y="58" font-size="12.5" fill="#94a3b8" text-anchor="end">updated 2026-12-09 21:34 KST</text>
   <text class="mono" x="1160" y="84" font-size="12.5" fill="#64748b" text-anchor="end">pulled from public APIs, not typed by hand</text>
     <g class="pop" style="animation-delay:0.10s">
       <rect x="36" y="122" width="360" height="118" rx="16" fill="#0a1022" stroke="#334155" stroke-opacity=".75"/>
@@ -56,7 +56,7 @@
       <rect x="804" y="140" width="4" height="82" rx="2" fill="url(#acc)"/>
       <text class="sans" x="830" y="178" font-size="46" font-weight="800" letter-spacing="-1" fill="url(#numG)">49</text>
       <text class="sans" x="830" y="206" font-size="16" font-weight="600" fill="#e2e8f0">PRs merged · open-math-agents</text>
-      <text class="mono" x="830" y="226" font-size="11.5" fill="#64748b">lefttosolve2/open-math-agents · ★343</text>
+      <text class="mono" x="830" y="226" font-size="11.5" fill="#64748b">lefttosolve2/open-math-agents · ★345</text>
     </g>
     <g class="pop" style="animation-delay:0.46s">
       <rect x="36" y="262" width="360" height="118" rx="16" fill="#0a1022" stroke="#334155" stroke-opacity=".75"/>
@@ -75,7 +75,7 @@
     <g class="pop" style="animation-delay:0.70s">
       <rect x="804" y="262" width="360" height="118" rx="16" fill="#0a1022" stroke="#334155" stroke-opacity=".75"/>
       <rect x="804" y="280" width="4" height="82" rx="2" fill="url(#acc)"/>
-      <text class="sans" x="830" y="318" font-size="46" font-weight="800" letter-spacing="-1" fill="url(#numG)">5,763</text>
+      <text class="sans" x="830" y="318" font-size="46" font-weight="800" letter-spacing="-1" fill="url(#numG)">5,863</text>
       <text class="sans" x="830" y="346" font-size="16" font-weight="600" fill="#e2e8f0">contributions in the last year</text>
       <text class="mono" x="830" y="366" font-size="11.5" fill="#64748b">public + private work · 224 public repos</text>
     </g>

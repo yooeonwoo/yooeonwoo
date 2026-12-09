@@ -92,7 +92,7 @@
       <animate attributeName="r" values="4.5;11" dur="1.8s" repeatCount="indefinite"/>
       <animate attributeName="opacity" values=".9;0" dur="1.8s" repeatCount="indefinite"/></circle>
     <text class="mono" x="1099" y="57" font-size="13" font-weight="700" fill="#86efac">LIVE</text>
-    <text class="mono" x="1152" y="90" font-size="12.5" fill="#94a3b8" text-anchor="end">updated 2026-12-09 15:39 KST</text>
+    <text class="mono" x="1152" y="90" font-size="12.5" fill="#94a3b8" text-anchor="end">updated 2026-12-09 21:34 KST</text>
     <text class="mono" x="1152" y="112" font-size="12.5" fill="#64748b" text-anchor="end">handle on the board: wjdrka</text>
   </g>
     <g class="rise" style="animation-delay:0.15s">
