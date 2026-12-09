@@ -1,8 +1,8 @@
 {
  "github": {
-  "contributions_year": 5758,
-  "ext_merged": 115,
-  "ext_open": 28,
+  "contributions_year": 5763,
+  "ext_merged": 119,
+  "ext_open": 24,
   "fc_links": {
    "8551": [],
    "8568": [
@@ -67,6 +67,11 @@
    "8657": [
     "PALOMAR-2026-11-29-000035"
    ],
+   "8658": [
+    "PALOMAR-2026-11-29-000037",
+    "PALOMAR-2026-11-29-000041",
+    "PALOMAR-2026-11-29-000050"
+   ],
    "8659": [
     "PALOMAR-2026-11-29-000042"
    ],
@@ -89,11 +94,17 @@
    "8667": [
     "PALOMAR-2026-11-29-000057"
    ],
+   "8668": [
+    "PALOMAR-2026-11-29-000065"
+   ],
    "8669": [
     "PALOMAR-2026-11-29-000069"
    ],
    "8690": [
     "PALOMAR-2026-11-29-000115"
+   ],
+   "8702": [
+    "PALOMAR-2026-11-29-000134"
    ],
    "8705": [
     "PALOMAR-2026-11-29-000137"
@@ -103,6 +114,9 @@
    ],
    "8714": [
     "PALOMAR-2026-11-30-000005"
+   ],
+   "8724": [
+    "PALOMAR-2026-11-30-000024"
    ],
    "8726": [
     "PALOMAR-2026-11-30-000032"
@@ -114,7 +128,7 @@
     "PALOMAR-2026-11-30-000039"
    ]
   },
-  "fc_merged": 35,
+  "fc_merged": 39,
   "fc_merged_list": [
    {
     "merged_at": "2026-11-29T18:23:48Z",
@@ -325,23 +339,47 @@
     "number": 8662,
     "title": "feat(ErdosProblems/118): link formal proof for `erdos_118` and `erdos_118.variants.larson`",
     "url": "https://github.com/google-deepmind/formal-conjectures/pull/8662"
+   },
+   {
+    "merged_at": "2026-12-09T02:04:45Z",
+    "number": 8724,
+    "title": "feat(Wikipedia/MeanValueProblem): link Palomar formal proof for Tischler real and equal-norm theorems",
+    "url": "https://github.com/google-deepmind/formal-conjectures/pull/8724"
+   },
+   {
+    "merged_at": "2026-12-09T02:06:21Z",
+    "number": 8702,
+    "title": "feat(Other/VCDimConvex): link Palomar formal proof for 3 convex VC/VC_n dimension theorems",
+    "url": "https://github.com/google-deepmind/formal-conjectures/pull/8702"
+   },
+   {
+    "merged_at": "2026-12-09T02:13:38Z",
+    "number": 8658,
+    "title": "feat(Wikipedia/HajosConjecture): link formal proofs for Hajós disproof, Catlin, and Dirac (k <= 4)",
+    "url": "https://github.com/google-deepmind/formal-conjectures/pull/8658"
+   },
+   {
+    "merged_at": "2026-12-09T02:13:39Z",
+    "number": 8668,
+    "title": "chore(SidorenkoConjecture): link Palomar formal proof for 7 solved cases",
+    "url": "https://github.com/google-deepmind/formal-conjectures/pull/8668"
    }
   ],
-  "fc_open": 12,
+  "fc_open": 8,
   "lean_repos": 147,
   "oma_merged": 49,
   "oma_open": 2,
   "own_repos": 175,
   "public_repos": 224,
   "stars": {
-   "google-deepmind/formal-conjectures": 1500,
-   "lefttosolve2/open-math-agents": 341
+   "google-deepmind/formal-conjectures": 1499,
+   "lefttosolve2/open-math-agents": 343
   },
   "watched_prs": [
    {
     "number": 70509,
     "repo": "vllm-project/vllm",
-    "stars": 98511,
+    "stars": 98531,
     "state": "open",
     "title": "[Bugfix][Frontend] Return text/plain for audio response_format=text",
     "url": "https://github.com/vllm-project/vllm/pull/70509"
@@ -349,7 +387,7 @@
    {
     "number": 51411,
     "repo": "huggingface/transformers",
-    "stars": 169762,
+    "stars": 169783,
     "state": "closed",
     "title": "Fix recurrent state rollback on single-token linear-attention decode",
     "url": "https://github.com/huggingface/transformers/pull/51411"
@@ -357,7 +395,7 @@
    {
     "number": 54965,
     "repo": "BerriAI/litellm",
-    "stars": 64766,
+    "stars": 64785,
     "state": "open",
     "title": "fix(azure_ai): raise upstream error on SSE error event in stream",
     "url": "https://github.com/BerriAI/litellm/pull/54965"
@@ -365,7 +403,7 @@
    {
     "number": 46707,
     "repo": "leanprover-community/mathlib4",
-    "stars": 4794,
+    "stars": 4797,
     "state": "open",
     "title": "feat(Probability/Combinatorics/BinomialRandomGraph): number of edges is binomial",
     "url": "https://github.com/leanprover-community/mathlib4/pull/46707"
@@ -1261,25 +1299,25 @@
   "rank_total": 2370,
   "recent_mine": 0,
   "recent_n": 200,
-  "registry_total": 2370
+  "registry_total": 2389
  },
  "sources": {
   "github": {
-   "at": "2026-12-09T09:42:22+09:00",
+   "at": "2026-12-09T15:39:56+09:00",
    "ok": true
   },
   "gpumode": {
-   "at": "2026-12-09T09:42:22+09:00",
+   "at": "2026-12-09T15:39:56+09:00",
    "ok": true
   },
   "orcid": {
-   "at": "2026-12-09T09:42:22+09:00",
+   "at": "2026-12-09T15:39:56+09:00",
    "ok": true
   },
   "palomar": {
-   "at": "2026-12-09T09:42:22+09:00",
+   "at": "2026-12-09T15:39:56+09:00",
    "ok": true
   }
  },
- "updated": "2026-12-09T09:42:22+09:00"
+ "updated": "2026-12-09T15:39:56+09:00"
 }
