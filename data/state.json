@@ -1,6 +1,6 @@
 {
  "github": {
-  "contributions_year": 5863,
+  "contributions_year": 5890,
   "ext_merged": 119,
   "ext_open": 23,
   "fc_links": {
@@ -372,14 +372,14 @@
   "own_repos": 175,
   "public_repos": 224,
   "stars": {
-   "google-deepmind/formal-conjectures": 1500,
-   "lefttosolve2/open-math-agents": 345
+   "google-deepmind/formal-conjectures": 1501,
+   "lefttosolve2/open-math-agents": 348
   },
   "watched_prs": [
    {
     "number": 70509,
     "repo": "vllm-project/vllm",
-    "stars": 98551,
+    "stars": 98559,
     "state": "open",
     "title": "[Bugfix][Frontend] Return text/plain for audio response_format=text",
     "url": "https://github.com/vllm-project/vllm/pull/70509"
@@ -387,7 +387,7 @@
    {
     "number": 51411,
     "repo": "huggingface/transformers",
-    "stars": 169802,
+    "stars": 169726,
     "state": "closed",
     "title": "Fix recurrent state rollback on single-token linear-attention decode",
     "url": "https://github.com/huggingface/transformers/pull/51411"
@@ -395,7 +395,7 @@
    {
     "number": 54965,
     "repo": "BerriAI/litellm",
-    "stars": 64811,
+    "stars": 64840,
     "state": "open",
     "title": "fix(azure_ai): raise upstream error on SSE error event in stream",
     "url": "https://github.com/BerriAI/litellm/pull/54965"
@@ -403,7 +403,7 @@
    {
     "number": 46707,
     "repo": "leanprover-community/mathlib4",
-    "stars": 4801,
+    "stars": 4807,
     "state": "open",
     "title": "feat(Probability/Combinatorics/BinomialRandomGraph): number of edges is binomial",
     "url": "https://github.com/leanprover-community/mathlib4/pull/46707"
@@ -1299,25 +1299,25 @@
   "rank_total": 2370,
   "recent_mine": 0,
   "recent_n": 200,
-  "registry_total": 2404
+  "registry_total": 2418
  },
  "sources": {
   "github": {
-   "at": "2026-12-09T21:34:41+09:00",
+   "at": "2026-12-10T03:27:35+09:00",
    "ok": true
   },
   "gpumode": {
-   "at": "2026-12-09T21:34:41+09:00",
+   "at": "2026-12-10T03:27:35+09:00",
    "ok": true
   },
   "orcid": {
-   "at": "2026-12-09T21:34:41+09:00",
+   "at": "2026-12-10T03:27:35+09:00",
    "ok": true
   },
   "palomar": {
-   "at": "2026-12-09T21:34:41+09:00",
+   "at": "2026-12-10T03:27:35+09:00",
    "ok": true
   }
  },
- "updated": "2026-12-09T21:34:41+09:00"
+ "updated": "2026-12-10T03:27:35+09:00"
 }
