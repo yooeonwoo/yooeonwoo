@@ -1,6 +1,6 @@
 {
  "github": {
-  "contributions_year": 6152,
+  "contributions_year": 6284,
   "ext_merged": 120,
   "ext_open": 22,
   "fc_links": {
@@ -382,14 +382,14 @@
   "own_repos": 175,
   "public_repos": 224,
   "stars": {
-   "google-deepmind/formal-conjectures": 1510,
-   "lefttosolve2/open-math-agents": 356
+   "google-deepmind/formal-conjectures": 1512,
+   "lefttosolve2/open-math-agents": 357
   },
   "watched_prs": [
    {
     "number": 70509,
     "repo": "vllm-project/vllm",
-    "stars": 98611,
+    "stars": 98622,
     "state": "open",
     "title": "[Bugfix][Frontend] Return text/plain for audio response_format=text",
     "url": "https://github.com/vllm-project/vllm/pull/70509"
@@ -397,7 +397,7 @@
    {
     "number": 51411,
     "repo": "huggingface/transformers",
-    "stars": 169770,
+    "stars": 169777,
     "state": "closed",
     "title": "Fix recurrent state rollback on single-token linear-attention decode",
     "url": "https://github.com/huggingface/transformers/pull/51411"
@@ -405,7 +405,7 @@
    {
     "number": 54965,
     "repo": "BerriAI/litellm",
-    "stars": 64906,
+    "stars": 64920,
     "state": "open",
     "title": "fix(azure_ai): raise upstream error on SSE error event in stream",
     "url": "https://github.com/BerriAI/litellm/pull/54965"
@@ -1305,29 +1305,29 @@
    }
   ],
   "rank": 5,
-  "rank_at": "2026-12-10T09:49:39+09:00",
-  "rank_total": 2436,
+  "rank_at": "2026-12-11T09:48:19+09:00",
+  "rank_total": 2496,
   "recent_mine": 0,
   "recent_n": 200,
-  "registry_total": 2485
+  "registry_total": 2496
  },
  "sources": {
   "github": {
-   "at": "2026-12-11T03:30:59+09:00",
+   "at": "2026-12-11T09:48:19+09:00",
    "ok": true
   },
   "gpumode": {
-   "at": "2026-12-11T03:30:59+09:00",
+   "at": "2026-12-11T09:48:19+09:00",
    "ok": true
   },
   "orcid": {
-   "at": "2026-12-11T03:30:59+09:00",
+   "at": "2026-12-11T09:48:19+09:00",
    "ok": true
   },
   "palomar": {
-   "at": "2026-12-11T03:30:59+09:00",
+   "at": "2026-12-11T09:48:19+09:00",
    "ok": true
   }
  },
- "updated": "2026-12-11T03:30:59+09:00"
+ "updated": "2026-12-11T09:48:19+09:00"
 }
