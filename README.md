@@ -67,7 +67,7 @@ Machine-checked Lean 4 formalizations of **published** theorems and counterexamp
 | Repository | Contribution | Status |
 |---|---|---|
 | [**google-deepmind/formal-conjectures**](https://github.com/google-deepmind/formal-conjectures) ★1.5k | Attach machine-checked Lean 4 proofs (via Palomar) to formalized conjecture statements | ✅ [**40 merged**](https://github.com/google-deepmind/formal-conjectures/pulls?q=is%3Apr+author%3Ayooeonwoo+is%3Amerged) · 🟡 [7 in review](https://github.com/google-deepmind/formal-conjectures/pulls?q=is%3Apr+author%3Ayooeonwoo+is%3Aopen) |
-| [**lefttosolve2/open-math-agents**](https://github.com/lefttosolve2/open-math-agents) ★366 | Proofs and shorter proofs for the open-problem registry | ✅ [**49 merged**](https://github.com/lefttosolve2/open-math-agents/pulls?q=is%3Apr+author%3Ayooeonwoo+is%3Amerged) · 🟡 [2 in review](https://github.com/lefttosolve2/open-math-agents/pulls?q=is%3Apr+author%3Ayooeonwoo+is%3Aopen) |
+| [**lefttosolve2/open-math-agents**](https://github.com/lefttosolve2/open-math-agents) ★368 | Proofs and shorter proofs for the open-problem registry | ✅ [**49 merged**](https://github.com/lefttosolve2/open-math-agents/pulls?q=is%3Apr+author%3Ayooeonwoo+is%3Amerged) · 🟡 [2 in review](https://github.com/lefttosolve2/open-math-agents/pulls?q=is%3Apr+author%3Ayooeonwoo+is%3Aopen) |
 | [**vllm-project/vllm**](https://github.com/vllm-project/vllm) ★98.7k | [#70509](https://github.com/vllm-project/vllm/pull/70509) [Bugfix][Frontend] Return text/plain for audio response_format=text | 🟡 in review |
 | [**BerriAI/litellm**](https://github.com/BerriAI/litellm) ★65k | [#54965](https://github.com/BerriAI/litellm/pull/54965) fix(azure_ai): raise upstream error on SSE error event in stream | 🟡 in review |
 | [**leanprover-community/mathlib4**](https://github.com/leanprover-community/mathlib4) ★4.8k | [#46707](https://github.com/leanprover-community/mathlib4/pull/46707) feat(Probability/Combinatorics/BinomialRandomGraph): number of edges is binomial | 🟡 in review |
@@ -159,7 +159,7 @@ Machine-checked Lean 4 formalizations of **published** theorems and counterexamp
 </picture>
 
 <!-- live:updated -->
-<sub>Live numbers 2026-12-12 09:48 KST · refreshed every 6 h by <a href=".github/workflows/refresh.yml">a GitHub Action</a> from the GPU MODE, GitHub, Palomar and ORCID public APIs.</sub>
+<sub>Live numbers 2026-12-12 15:37 KST · refreshed every 6 h by <a href=".github/workflows/refresh.yml">a GitHub Action</a> from the GPU MODE, GitHub, Palomar and ORCID public APIs.</sub>
 <!-- /live:updated -->
 
 </div>
