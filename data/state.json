@@ -1,6 +1,6 @@
 {
  "github": {
-  "contributions_year": 6387,
+  "contributions_year": 6427,
   "ext_merged": 120,
   "ext_open": 22,
   "fc_links": {
@@ -383,13 +383,13 @@
   "public_repos": 224,
   "stars": {
    "google-deepmind/formal-conjectures": 1521,
-   "lefttosolve2/open-math-agents": 365
+   "lefttosolve2/open-math-agents": 366
   },
   "watched_prs": [
    {
     "number": 70509,
     "repo": "vllm-project/vllm",
-    "stars": 98671,
+    "stars": 98683,
     "state": "open",
     "title": "[Bugfix][Frontend] Return text/plain for audio response_format=text",
     "url": "https://github.com/vllm-project/vllm/pull/70509"
@@ -397,7 +397,7 @@
    {
     "number": 51411,
     "repo": "huggingface/transformers",
-    "stars": 169794,
+    "stars": 169729,
     "state": "closed",
     "title": "Fix recurrent state rollback on single-token linear-attention decode",
     "url": "https://github.com/huggingface/transformers/pull/51411"
@@ -405,7 +405,7 @@
    {
     "number": 54965,
     "repo": "BerriAI/litellm",
-    "stars": 64979,
+    "stars": 64986,
     "state": "open",
     "title": "fix(azure_ai): raise upstream error on SSE error event in stream",
     "url": "https://github.com/BerriAI/litellm/pull/54965"
@@ -1305,29 +1305,29 @@
    }
   ],
   "rank": 5,
-  "rank_at": "2026-12-11T09:48:19+09:00",
-  "rank_total": 2496,
+  "rank_at": "2026-12-12T09:48:46+09:00",
+  "rank_total": 2564,
   "recent_mine": 0,
   "recent_n": 200,
-  "registry_total": 2548
+  "registry_total": 2564
  },
  "sources": {
   "github": {
-   "at": "2026-12-12T03:30:02+09:00",
+   "at": "2026-12-12T09:48:46+09:00",
    "ok": true
   },
   "gpumode": {
-   "at": "2026-12-12T03:30:02+09:00",
+   "at": "2026-12-12T09:48:46+09:00",
    "ok": true
   },
   "orcid": {
-   "at": "2026-12-12T03:30:02+09:00",
+   "at": "2026-12-12T09:48:46+09:00",
    "ok": true
   },
   "palomar": {
-   "at": "2026-12-12T03:30:02+09:00",
+   "at": "2026-12-12T09:48:46+09:00",
    "ok": true
   }
  },
- "updated": "2026-12-12T03:30:02+09:00"
+ "updated": "2026-12-12T09:48:46+09:00"
 }
