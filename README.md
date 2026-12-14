@@ -159,7 +159,7 @@ Machine-checked Lean 4 formalizations of **published** theorems and counterexamp
 </picture>
 
 <!-- live:updated -->
-<sub>Live numbers 2026-12-14 21:35 KST · refreshed every 6 h by <a href=".github/workflows/refresh.yml">a GitHub Action</a> from the GPU MODE, GitHub, Palomar and ORCID public APIs.</sub>
+<sub>Live numbers 2026-12-15 03:29 KST · refreshed every 6 h by <a href=".github/workflows/refresh.yml">a GitHub Action</a> from the GPU MODE, GitHub, Palomar and ORCID public APIs.</sub>
 <!-- /live:updated -->
 
 </div>
