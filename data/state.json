@@ -1,10 +1,11 @@
 {
  "github": {
-  "contributions_year": 6681,
-  "ext_merged": 120,
-  "ext_open": 22,
+  "contributions_year": 6708,
+  "ext_merged": 121,
+  "ext_open": 21,
   "fc_links": {
    "8551": [],
+   "8552": [],
    "8568": [
     "PALOMAR-2026-11-28-000038",
     "PALOMAR-2026-11-29-000086"
@@ -132,7 +133,7 @@
     "PALOMAR-2026-11-30-000039"
    ]
   },
-  "fc_merged": 40,
+  "fc_merged": 41,
   "fc_merged_list": [
    {
     "merged_at": "2026-11-29T18:23:48Z",
@@ -373,23 +374,29 @@
     "number": 8633,
     "title": "feat(Wikipedia/Kaplansky): link formal proofs for char-zero direct finiteness and Unit Conjecture disproof",
     "url": "https://github.com/google-deepmind/formal-conjectures/pull/8633"
+   },
+   {
+    "merged_at": "2026-12-15T02:29:46Z",
+    "number": 8552,
+    "title": "feat(OpenQuantumProblems/38): formalize PPT-squared conjecture and disproof",
+    "url": "https://github.com/google-deepmind/formal-conjectures/pull/8552"
    }
   ],
-  "fc_open": 7,
+  "fc_open": 6,
   "lean_repos": 147,
   "oma_merged": 49,
   "oma_open": 2,
   "own_repos": 175,
   "public_repos": 224,
   "stars": {
-   "google-deepmind/formal-conjectures": 1535,
-   "lefttosolve2/open-math-agents": 388
+   "google-deepmind/formal-conjectures": 1536,
+   "lefttosolve2/open-math-agents": 390
   },
   "watched_prs": [
    {
     "number": 70509,
     "repo": "vllm-project/vllm",
-    "stars": 98831,
+    "stars": 98845,
     "state": "open",
     "title": "[Bugfix][Frontend] Return text/plain for audio response_format=text",
     "url": "https://github.com/vllm-project/vllm/pull/70509"
@@ -397,7 +404,7 @@
    {
     "number": 51411,
     "repo": "huggingface/transformers",
-    "stars": 169822,
+    "stars": 169834,
     "state": "closed",
     "title": "Fix recurrent state rollback on single-token linear-attention decode",
     "url": "https://github.com/huggingface/transformers/pull/51411"
@@ -405,7 +412,7 @@
    {
     "number": 54965,
     "repo": "BerriAI/litellm",
-    "stars": 65040,
+    "stars": 65052,
     "state": "open",
     "title": "fix(azure_ai): raise upstream error on SSE error event in stream",
     "url": "https://github.com/BerriAI/litellm/pull/54965"
@@ -413,7 +420,7 @@
    {
     "number": 46707,
     "repo": "leanprover-community/mathlib4",
-    "stars": 4849,
+    "stars": 4853,
     "state": "open",
     "title": "feat(Probability/Combinatorics/BinomialRandomGraph): number of edges is binomial",
     "url": "https://github.com/leanprover-community/mathlib4/pull/46707"
@@ -1309,25 +1316,25 @@
   "rank_total": 2774,
   "recent_mine": 0,
   "recent_n": 200,
-  "registry_total": 2774
+  "registry_total": 2791
  },
  "sources": {
   "github": {
-   "at": "2026-12-15T09:48:52+09:00",
+   "at": "2026-12-15T15:40:21+09:00",
    "ok": true
   },
   "gpumode": {
-   "at": "2026-12-15T09:48:52+09:00",
+   "at": "2026-12-15T15:40:21+09:00",
    "ok": true
   },
   "orcid": {
-   "at": "2026-12-15T09:48:52+09:00",
+   "at": "2026-12-15T15:40:21+09:00",
    "ok": true
   },
   "palomar": {
-   "at": "2026-12-15T09:48:52+09:00",
+   "at": "2026-12-15T15:40:21+09:00",
    "ok": true
   }
  },
- "updated": "2026-12-15T09:48:52+09:00"
+ "updated": "2026-12-15T15:40:21+09:00"
 }
