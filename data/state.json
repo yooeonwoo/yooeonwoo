@@ -1,6 +1,6 @@
 {
  "github": {
-  "contributions_year": 6751,
+  "contributions_year": 6822,
   "ext_merged": 121,
   "ext_open": 21,
   "fc_links": {
@@ -389,14 +389,14 @@
   "own_repos": 175,
   "public_repos": 224,
   "stars": {
-   "google-deepmind/formal-conjectures": 1543,
-   "lefttosolve2/open-math-agents": 396
+   "google-deepmind/formal-conjectures": 1544,
+   "lefttosolve2/open-math-agents": 395
   },
   "watched_prs": [
    {
     "number": 70509,
     "repo": "vllm-project/vllm",
-    "stars": 98956,
+    "stars": 98965,
     "state": "open",
     "title": "[Bugfix][Frontend] Return text/plain for audio response_format=text",
     "url": "https://github.com/vllm-project/vllm/pull/70509"
@@ -404,7 +404,7 @@
    {
     "number": 51411,
     "repo": "huggingface/transformers",
-    "stars": 169911,
+    "stars": 169915,
     "state": "closed",
     "title": "Fix recurrent state rollback on single-token linear-attention decode",
     "url": "https://github.com/huggingface/transformers/pull/51411"
@@ -412,7 +412,7 @@
    {
     "number": 54965,
     "repo": "BerriAI/litellm",
-    "stars": 65153,
+    "stars": 65157,
     "state": "open",
     "title": "fix(azure_ai): raise upstream error on SSE error event in stream",
     "url": "https://github.com/BerriAI/litellm/pull/54965"
@@ -420,7 +420,7 @@
    {
     "number": 46707,
     "repo": "leanprover-community/mathlib4",
-    "stars": 4869,
+    "stars": 4868,
     "state": "open",
     "title": "feat(Probability/Combinatorics/BinomialRandomGraph): number of edges is binomial",
     "url": "https://github.com/leanprover-community/mathlib4/pull/46707"
@@ -1312,29 +1312,29 @@
    }
   ],
   "rank": 5,
-  "rank_at": "2026-12-16T09:40:55+09:00",
-  "rank_total": 2846,
+  "rank_at": "2026-12-17T09:38:06+09:00",
+  "rank_total": 2907,
   "recent_mine": 0,
   "recent_n": 200,
-  "registry_total": 2899
+  "registry_total": 2907
  },
  "sources": {
   "github": {
-   "at": "2026-12-17T03:22:37+09:00",
+   "at": "2026-12-17T09:38:06+09:00",
    "ok": true
   },
   "gpumode": {
-   "at": "2026-12-17T03:22:37+09:00",
+   "at": "2026-12-17T09:38:06+09:00",
    "ok": true
   },
   "orcid": {
-   "at": "2026-12-17T03:22:37+09:00",
+   "at": "2026-12-17T09:38:06+09:00",
    "ok": true
   },
   "palomar": {
-   "at": "2026-12-17T03:22:37+09:00",
+   "at": "2026-12-17T09:38:06+09:00",
    "ok": true
   }
  },
- "updated": "2026-12-17T03:22:37+09:00"
+ "updated": "2026-12-17T09:38:06+09:00"
 }
