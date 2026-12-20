@@ -1,6 +1,6 @@
 {
  "github": {
-  "contributions_year": 6885,
+  "contributions_year": 6900,
   "ext_merged": 121,
   "ext_open": 21,
   "fc_links": {
@@ -396,7 +396,7 @@
    {
     "number": 70509,
     "repo": "vllm-project/vllm",
-    "stars": 99151,
+    "stars": 99159,
     "state": "open",
     "title": "[Bugfix][Frontend] Return text/plain for audio response_format=text",
     "url": "https://github.com/vllm-project/vllm/pull/70509"
@@ -404,7 +404,7 @@
    {
     "number": 51411,
     "repo": "huggingface/transformers",
-    "stars": 170017,
+    "stars": 170031,
     "state": "closed",
     "title": "Fix recurrent state rollback on single-token linear-attention decode",
     "url": "https://github.com/huggingface/transformers/pull/51411"
@@ -412,7 +412,7 @@
    {
     "number": 54965,
     "repo": "BerriAI/litellm",
-    "stars": 65326,
+    "stars": 65341,
     "state": "open",
     "title": "fix(azure_ai): raise upstream error on SSE error event in stream",
     "url": "https://github.com/BerriAI/litellm/pull/54965"
@@ -420,7 +420,7 @@
    {
     "number": 46707,
     "repo": "leanprover-community/mathlib4",
-    "stars": 4882,
+    "stars": 4884,
     "state": "open",
     "title": "feat(Probability/Combinatorics/BinomialRandomGraph): number of edges is binomial",
     "url": "https://github.com/leanprover-community/mathlib4/pull/46707"
@@ -1312,29 +1312,29 @@
    }
   ],
   "rank": 6,
-  "rank_at": "2026-12-19T09:36:48+09:00",
-  "rank_total": 3086,
+  "rank_at": "2026-12-20T09:38:19+09:00",
+  "rank_total": 3431,
   "recent_mine": 0,
   "recent_n": 200,
-  "registry_total": 3343
+  "registry_total": 3431
  },
  "sources": {
   "github": {
-   "at": "2026-12-20T03:22:43+09:00",
+   "at": "2026-12-20T09:38:19+09:00",
    "ok": true
   },
   "gpumode": {
-   "at": "2026-12-20T03:22:43+09:00",
+   "at": "2026-12-20T09:38:19+09:00",
    "ok": true
   },
   "orcid": {
-   "at": "2026-12-20T03:22:43+09:00",
+   "at": "2026-12-20T09:38:19+09:00",
    "ok": true
   },
   "palomar": {
-   "at": "2026-12-20T03:22:43+09:00",
+   "at": "2026-12-20T09:38:19+09:00",
    "ok": true
   }
  },
- "updated": "2026-12-20T03:22:43+09:00"
+ "updated": "2026-12-20T09:38:19+09:00"
 }
