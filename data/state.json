@@ -1,6 +1,6 @@
 {
  "github": {
-  "contributions_year": 6935,
+  "contributions_year": 6936,
   "ext_merged": 122,
   "ext_open": 20,
   "fc_links": {
@@ -396,7 +396,7 @@
    {
     "number": 70509,
     "repo": "vllm-project/vllm",
-    "stars": 99295,
+    "stars": 99311,
     "state": "open",
     "title": "[Bugfix][Frontend] Return text/plain for audio response_format=text",
     "url": "https://github.com/vllm-project/vllm/pull/70509"
@@ -404,7 +404,7 @@
    {
     "number": 51411,
     "repo": "huggingface/transformers",
-    "stars": 170104,
+    "stars": 170119,
     "state": "closed",
     "title": "Fix recurrent state rollback on single-token linear-attention decode",
     "url": "https://github.com/huggingface/transformers/pull/51411"
@@ -412,7 +412,7 @@
    {
     "number": 54965,
     "repo": "BerriAI/litellm",
-    "stars": 65471,
+    "stars": 65492,
     "state": "open",
     "title": "fix(azure_ai): raise upstream error on SSE error event in stream",
     "url": "https://github.com/BerriAI/litellm/pull/54965"
@@ -420,7 +420,7 @@
    {
     "number": 46707,
     "repo": "leanprover-community/mathlib4",
-    "stars": 4893,
+    "stars": 4894,
     "state": "open",
     "title": "feat(Probability/Combinatorics/BinomialRandomGraph): number of edges is binomial",
     "url": "https://github.com/leanprover-community/mathlib4/pull/46707"
@@ -1316,25 +1316,25 @@
   "rank_total": 3732,
   "recent_mine": 0,
   "recent_n": 200,
-  "registry_total": 3732
+  "registry_total": 3750
  },
  "sources": {
   "github": {
-   "at": "2026-12-22T09:38:23+09:00",
+   "at": "2026-12-22T15:31:19+09:00",
    "ok": true
   },
   "gpumode": {
-   "at": "2026-12-22T09:38:23+09:00",
+   "at": "2026-12-22T15:31:19+09:00",
    "ok": true
   },
   "orcid": {
-   "at": "2026-12-22T09:38:23+09:00",
+   "at": "2026-12-22T15:31:19+09:00",
    "ok": true
   },
   "palomar": {
-   "at": "2026-12-22T09:38:23+09:00",
+   "at": "2026-12-22T15:31:19+09:00",
    "ok": true
   }
  },
- "updated": "2026-12-22T09:38:23+09:00"
+ "updated": "2026-12-22T15:31:19+09:00"
 }
