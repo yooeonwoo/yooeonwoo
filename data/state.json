@@ -1,6 +1,6 @@
 {
  "github": {
-  "contributions_year": 7058,
+  "contributions_year": 7062,
   "ext_merged": 123,
   "ext_open": 19,
   "fc_links": {
@@ -396,7 +396,7 @@
    {
     "number": 70509,
     "repo": "vllm-project/vllm",
-    "stars": 99716,
+    "stars": 99740,
     "state": "open",
     "title": "[Bugfix][Frontend] Return text/plain for audio response_format=text",
     "url": "https://github.com/vllm-project/vllm/pull/70509"
@@ -404,7 +404,7 @@
    {
     "number": 51411,
     "repo": "huggingface/transformers",
-    "stars": 170420,
+    "stars": 170435,
     "state": "closed",
     "title": "Fix recurrent state rollback on single-token linear-attention decode",
     "url": "https://github.com/huggingface/transformers/pull/51411"
@@ -412,7 +412,7 @@
    {
     "number": 54965,
     "repo": "BerriAI/litellm",
-    "stars": 66246,
+    "stars": 66264,
     "state": "open",
     "title": "fix(azure_ai): raise upstream error on SSE error event in stream",
     "url": "https://github.com/BerriAI/litellm/pull/54965"
@@ -420,7 +420,7 @@
    {
     "number": 46707,
     "repo": "leanprover-community/mathlib4",
-    "stars": 4938,
+    "stars": 4940,
     "state": "open",
     "title": "feat(Probability/Combinatorics/BinomialRandomGraph): number of edges is binomial",
     "url": "https://github.com/leanprover-community/mathlib4/pull/46707"
@@ -1320,21 +1320,21 @@
  },
  "sources": {
   "github": {
-   "at": "2026-12-28T09:42:14+09:00",
+   "at": "2026-12-28T15:41:23+09:00",
    "ok": true
   },
   "gpumode": {
-   "at": "2026-12-28T09:42:14+09:00",
+   "at": "2026-12-28T15:41:23+09:00",
    "ok": true
   },
   "orcid": {
-   "at": "2026-12-28T09:42:14+09:00",
+   "at": "2026-12-28T15:41:23+09:00",
    "ok": true
   },
   "palomar": {
-   "at": "2026-12-28T09:42:14+09:00",
+   "at": "2026-12-28T15:41:23+09:00",
    "ok": true
   }
  },
- "updated": "2026-12-28T09:42:14+09:00"
+ "updated": "2026-12-28T15:41:23+09:00"
 }
