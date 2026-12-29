@@ -389,14 +389,14 @@
   "own_repos": 175,
   "public_repos": 224,
   "stars": {
-   "google-deepmind/formal-conjectures": 1586,
-   "lefttosolve2/open-math-agents": 471
+   "google-deepmind/formal-conjectures": 1587,
+   "lefttosolve2/open-math-agents": 472
   },
   "watched_prs": [
    {
     "number": 70509,
     "repo": "vllm-project/vllm",
-    "stars": 99821,
+    "stars": 99833,
     "state": "open",
     "title": "[Bugfix][Frontend] Return text/plain for audio response_format=text",
     "url": "https://github.com/vllm-project/vllm/pull/70509"
@@ -404,7 +404,7 @@
    {
     "number": 51411,
     "repo": "huggingface/transformers",
-    "stars": 170492,
+    "stars": 170489,
     "state": "closed",
     "title": "Fix recurrent state rollback on single-token linear-attention decode",
     "url": "https://github.com/huggingface/transformers/pull/51411"
@@ -412,7 +412,7 @@
    {
     "number": 54965,
     "repo": "BerriAI/litellm",
-    "stars": 66351,
+    "stars": 66363,
     "state": "open",
     "title": "fix(azure_ai): raise upstream error on SSE error event in stream",
     "url": "https://github.com/BerriAI/litellm/pull/54965"
@@ -1320,21 +1320,21 @@
  },
  "sources": {
   "github": {
-   "at": "2026-12-29T21:27:15+09:00",
+   "at": "2026-12-30T03:26:40+09:00",
    "ok": true
   },
   "gpumode": {
-   "at": "2026-12-29T21:27:15+09:00",
+   "at": "2026-12-30T03:26:40+09:00",
    "ok": true
   },
   "orcid": {
-   "at": "2026-12-29T21:27:15+09:00",
+   "at": "2026-12-30T03:26:40+09:00",
    "ok": true
   },
   "palomar": {
-   "at": "2026-12-29T21:27:15+09:00",
+   "at": "2026-12-30T03:26:40+09:00",
    "ok": true
   }
  },
- "updated": "2026-12-29T21:27:15+09:00"
+ "updated": "2026-12-30T03:26:40+09:00"
 }
