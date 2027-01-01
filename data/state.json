@@ -1,6 +1,6 @@
 {
  "github": {
-  "contributions_year": 7070,
+  "contributions_year": 7108,
   "ext_merged": 123,
   "ext_open": 19,
   "fc_links": {
@@ -389,14 +389,14 @@
   "own_repos": 175,
   "public_repos": 224,
   "stars": {
-   "google-deepmind/formal-conjectures": 1597,
-   "lefttosolve2/open-math-agents": 476
+   "google-deepmind/formal-conjectures": 1599,
+   "lefttosolve2/open-math-agents": 475
   },
   "watched_prs": [
    {
     "number": 70509,
     "repo": "vllm-project/vllm",
-    "stars": 99970,
+    "stars": 99978,
     "state": "open",
     "title": "[Bugfix][Frontend] Return text/plain for audio response_format=text",
     "url": "https://github.com/vllm-project/vllm/pull/70509"
@@ -404,7 +404,7 @@
    {
     "number": 51411,
     "repo": "huggingface/transformers",
-    "stars": 170564,
+    "stars": 170576,
     "state": "closed",
     "title": "Fix recurrent state rollback on single-token linear-attention decode",
     "url": "https://github.com/huggingface/transformers/pull/51411"
@@ -420,7 +420,7 @@
    {
     "number": 46707,
     "repo": "leanprover-community/mathlib4",
-    "stars": 4967,
+    "stars": 4970,
     "state": "open",
     "title": "feat(Probability/Combinatorics/BinomialRandomGraph): number of edges is binomial",
     "url": "https://github.com/leanprover-community/mathlib4/pull/46707"
@@ -1316,25 +1316,25 @@
   "rank_total": 4677,
   "recent_mine": 0,
   "recent_n": 200,
-  "registry_total": 4677
+  "registry_total": 4753
  },
  "sources": {
   "github": {
-   "at": "2027-01-01T09:43:30+09:00",
+   "at": "2027-01-01T15:32:32+09:00",
    "ok": true
   },
   "gpumode": {
-   "at": "2027-01-01T09:43:30+09:00",
+   "at": "2027-01-01T15:32:32+09:00",
    "ok": true
   },
   "orcid": {
-   "at": "2027-01-01T09:43:30+09:00",
+   "at": "2027-01-01T15:32:32+09:00",
    "ok": true
   },
   "palomar": {
-   "at": "2027-01-01T09:43:30+09:00",
+   "at": "2027-01-01T15:32:32+09:00",
    "ok": true
   }
  },
- "updated": "2027-01-01T09:43:30+09:00"
+ "updated": "2027-01-01T15:32:32+09:00"
 }
